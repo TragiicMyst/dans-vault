@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-28T14:06:31.268Z",
-  "stateUpdatedAt": "2026-11-28T14:06:31.268Z",
-  "lastAttemptAt": "2026-11-28T14:06:31.268Z",
-  "lastScanAt": "2026-11-28T14:06:31.268Z",
+  "generatedAt": "2026-11-28T20:54:07.054Z",
+  "stateUpdatedAt": "2026-11-28T20:54:07.054Z",
+  "lastAttemptAt": "2026-11-28T20:54:07.054Z",
+  "lastScanAt": "2026-11-28T20:54:07.054Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Dri-FIT Top::nike dri fit top",
-    "Nike Quarter Zip::nike quarter zip",
-    "Nike Fleece::nike fleece",
-    "Nike Gilet::nike gilet",
-    "Nike Windbreaker::nike windbreaker",
-    "Nike Anorak::nike anorak"
+    "Nike Rain Jacket::nike rain jacket",
+    "Nike Woven Jacket::nike woven jacket",
+    "Nike Bomber Jacket::nike bomber jacket",
+    "Nike Coat::nike coat",
+    "Nike Shorts::nike shorts",
+    "Nike Cargo Trousers::nike cargo trousers"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
   "catalogMarkers": 1344,
-  "catalogItems": 1035,
-  "candidateItems": 275,
-  "freshItems": 216,
-  "qualifyingAlerts": 109,
+  "catalogItems": 1114,
+  "candidateItems": 292,
+  "freshItems": 228,
+  "qualifyingAlerts": 132,
   "qualifyingByCondition": {
-    "veryGood": 98,
-    "newWithoutTags": 6,
-    "newWithTags": 5
+    "veryGood": 104,
+    "newWithTags": 14,
+    "newWithoutTags": 14
   },
-  "deliveredAlerts": 109,
+  "deliveredAlerts": 132,
   "deliveredByCondition": {
-    "veryGood": 98,
-    "newWithoutTags": 6,
-    "newWithTags": 5
+    "veryGood": 104,
+    "newWithTags": 14,
+    "newWithoutTags": 14
   },
   "duplicateSuppressed": 1,
   "discordFailures": 0,
@@ -69,12 +69,12 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "condition": 50,
-    "recovery-no-fresh-signal": 58,
-    "keyword": 15,
-    "price": 33,
+    "price": 36,
+    "keyword": 10,
+    "recovery-no-fresh-signal": 63,
+    "condition": 33,
     "size": 4,
-    "detail-budget-exhausted": 5
+    "detail-budget-exhausted": 13
   },
   "failures": {}
 }
