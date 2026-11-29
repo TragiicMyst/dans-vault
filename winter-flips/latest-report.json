@@ -2,29 +2,65 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-11-28T18:40:36.616Z",
+    "startedAt": "2026-11-29T00:07:26.959Z",
     "searchGroups": [
-      "hunter:berghaus-puffer",
-      "hunter:napapijri-jacket",
-      "tnf-1996-nuptse:north-face-nuptse-700",
-      "tnf-1996-nuptse:north-face-1996-nuptse",
-      "tnf-himalayan:north-face-himalayan-puffer",
-      "tnf-himalayan:north-face-hmlyn-parka",
-      "tnf-baltoro:north-face-baltoro-jacket",
-      "tnf-summit-down:north-face-summit-series-down"
+      "napapijri-skidoo:napapijri-skidoo-jacket",
+      "napapijri-skidoo:napapijri-rainforest-winter",
+      "hunter:north-face-coat",
+      "hunter:north-face-puffer",
+      "hunter:north-face-700",
+      "hunter:mens-north-face-jacket",
+      "hunter:rab-puffer",
+      "hunter:rab-down-jacket"
     ],
-    "vintedItems": 236,
-    "freshItems": 20,
+    "vintedItems": 274,
+    "freshItems": 51,
     "freshByAge": 0,
-    "freshByNewId": 20,
+    "freshByNewId": 51,
     "bootstrapBlocked": 0,
-    "staleBlocked": 0,
-    "candidates": 2,
-    "alerts": 0,
+    "staleBlocked": 39,
+    "candidates": 6,
+    "alerts": 1,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-11-29T00:07:29.688Z",
+      "platform": "VINTED",
+      "id": "11008395829",
+      "title": "napapijri rainforest winter jacket black xl brand new without tags",
+      "url": "https://www.vinted.co.uk/items/11008395829-napapijri-rainforest-winter-jacket-black-xl-brand-new-without-tags",
+      "modelId": "napapijri-skidoo",
+      "buyPrice": 3,
+      "estimatedNetProfit": 68.47,
+      "roi": 2282.33,
+      "score": 91
+    },
+    {
+      "at": "2026-11-29T00:04:34.204Z",
+      "platform": "VINTED",
+      "id": "11008490651",
+      "title": "ladies nike puffer jacket down 550 fill size large new with tags fit 12 14",
+      "url": "https://www.vinted.co.uk/items/11008490651-ladies-nike-puffer-jacket-down-550-fill-size-large-new-with-tags-fit-12-14",
+      "modelId": "nike-puffer",
+      "buyPrice": 2,
+      "estimatedNetProfit": 58.92,
+      "roi": 2946,
+      "score": 92
+    },
+    {
+      "at": "2026-11-29T00:01:30.190Z",
+      "platform": "VINTED",
+      "id": "11009780822",
+      "title": "rab electron pro down jacket large",
+      "url": "https://www.vinted.co.uk/items/11009780822-rab-electron-pro-down-jacket-large",
+      "modelId": "rab-electron",
+      "buyPrice": 1,
+      "estimatedNetProfit": 109.77,
+      "roi": 10977,
+      "score": 92
+    },
     {
       "at": "2026-11-28T18:37:49.756Z",
       "platform": "VINTED",
@@ -228,42 +264,6 @@
       "estimatedNetProfit": 52.2,
       "roi": 870,
       "score": 92
-    },
-    {
-      "at": "2026-11-27T20:06:16.740Z",
-      "platform": "VINTED",
-      "id": "10988708240",
-      "title": "nike puffer jacket",
-      "url": "https://www.vinted.co.uk/items/10988708240-nike-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 9,
-      "estimatedNetProfit": 49.03,
-      "roi": 544.78,
-      "score": 92
-    },
-    {
-      "at": "2026-11-27T20:06:16.147Z",
-      "platform": "VINTED",
-      "id": "10992248970",
-      "title": "nike puffer",
-      "url": "https://www.vinted.co.uk/items/10992248970-nike-puffer",
-      "modelId": "nike-puffer",
-      "buyPrice": 3,
-      "estimatedNetProfit": 53.06,
-      "roi": 1768.67,
-      "score": 87
-    },
-    {
-      "at": "2026-11-27T20:03:19.964Z",
-      "platform": "VINTED",
-      "id": "10991893278",
-      "title": "patagonia mens down sweater hoody navy xl puffer",
-      "url": "https://www.vinted.co.uk/items/10991893278-patagonia-mens-down-sweater-hoody-navy-xl-puffer",
-      "modelId": "patagonia-down-sweater",
-      "buyPrice": 2,
-      "estimatedNetProfit": 88.64,
-      "roi": 4432,
-      "score": 93
     }
   ]
 }
