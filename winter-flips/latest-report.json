@@ -2,29 +2,53 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-11-29T00:07:26.959Z",
+    "startedAt": "2026-11-29T07:12:24.663Z",
     "searchGroups": [
-      "napapijri-skidoo:napapijri-skidoo-jacket",
-      "napapijri-skidoo:napapijri-rainforest-winter",
-      "hunter:north-face-coat",
-      "hunter:north-face-puffer",
-      "hunter:north-face-700",
-      "hunter:mens-north-face-jacket",
-      "hunter:rab-puffer",
-      "hunter:rab-down-jacket"
+      "rab-electron:rab-electron-pro",
+      "patagonia-down-sweater:patagonia-down-sweater-jacket",
+      "patagonia-down-sweater:patagonia-down-sweater-hoody",
+      "patagonia-fitz-roy:patagonia-fitz-roy-down",
+      "arcteryx-cerium:arcteryx-cerium-jacket",
+      "arcteryx-cerium:arc-teryx-cerium",
+      "arcteryx-thorium:arcteryx-thorium-jacket",
+      "arcteryx-thorium:arc-teryx-thorium"
     ],
-    "vintedItems": 274,
-    "freshItems": 51,
+    "vintedItems": 152,
+    "freshItems": 0,
     "freshByAge": 0,
-    "freshByNewId": 51,
+    "freshByNewId": 0,
     "bootstrapBlocked": 0,
-    "staleBlocked": 39,
-    "candidates": 6,
-    "alerts": 1,
+    "staleBlocked": 0,
+    "candidates": 0,
+    "alerts": 0,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-11-29T07:06:33.903Z",
+      "platform": "VINTED",
+      "id": "11006784750",
+      "title": "toddlers nike puffer coat",
+      "url": "https://www.vinted.co.uk/items/11006784750-toddlers-nike-puffer-coat",
+      "modelId": "nike-puffer",
+      "buyPrice": 2,
+      "estimatedNetProfit": 51.8,
+      "roi": 2590,
+      "score": 87
+    },
+    {
+      "at": "2026-11-29T07:06:33.259Z",
+      "platform": "VINTED",
+      "id": "11006893949",
+      "title": "nike puffer and mountain puffer gilet bundle",
+      "url": "https://www.vinted.co.uk/items/11006893949-nike-puffer-and-mountain-puffer-gilet-bundle",
+      "modelId": "nike-puffer",
+      "buyPrice": 1,
+      "estimatedNetProfit": 46.2,
+      "roi": 4620,
+      "score": 92
+    },
     {
       "at": "2026-11-29T00:07:29.688Z",
       "platform": "VINTED",
@@ -240,30 +264,6 @@
       "estimatedNetProfit": 47.65,
       "roi": 1588.33,
       "score": 85
-    },
-    {
-      "at": "2026-11-27T20:06:17.830Z",
-      "platform": "VINTED",
-      "id": "10987372587",
-      "title": "nike puffer dark green jacket",
-      "url": "https://www.vinted.co.uk/items/10987372587-nike-puffer-dark-green-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 1,
-      "estimatedNetProfit": 51.31,
-      "roi": 5131,
-      "score": 92
-    },
-    {
-      "at": "2026-11-27T20:06:17.275Z",
-      "platform": "VINTED",
-      "id": "10988025155",
-      "title": "grey nike puffer jacket size xl",
-      "url": "https://www.vinted.co.uk/items/10988025155-grey-nike-puffer-jacket-size-xl",
-      "modelId": "nike-puffer",
-      "buyPrice": 6,
-      "estimatedNetProfit": 52.2,
-      "roi": 870,
-      "score": 92
     }
   ]
 }
