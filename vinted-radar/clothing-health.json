@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-11-30T22:47:37.590Z",
-  "stateUpdatedAt": "2026-11-30T22:47:37.590Z",
-  "lastAttemptAt": "2026-11-30T22:47:37.590Z",
-  "lastScanAt": "2026-11-30T22:47:37.590Z",
+  "generatedAt": "2026-11-30T23:45:10.394Z",
+  "stateUpdatedAt": "2026-11-30T23:45:10.394Z",
+  "lastAttemptAt": "2026-11-30T23:45:10.394Z",
+  "lastScanAt": "2026-11-30T23:45:10.394Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Football Shirt::nike football shirt",
-    "Nike Training Top::nike training top",
-    "Nike Dri-FIT Top::nike dri fit top",
-    "Nike Quarter Zip::nike quarter zip",
-    "Nike Fleece::nike fleece",
-    "Nike Gilet::nike gilet"
+    "Nike Windbreaker::nike windbreaker",
+    "Nike Anorak::nike anorak",
+    "Nike Rain Jacket::nike rain jacket",
+    "Nike Woven Jacket::nike woven jacket",
+    "Nike Bomber Jacket::nike bomber jacket",
+    "Nike Coat::nike coat"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
   "catalogMarkers": 1344,
-  "catalogItems": 1013,
-  "candidateItems": 332,
-  "freshItems": 288,
-  "qualifyingAlerts": 157,
+  "catalogItems": 1107,
+  "candidateItems": 223,
+  "freshItems": 141,
+  "qualifyingAlerts": 69,
   "qualifyingByCondition": {
-    "newWithoutTags": 20,
-    "veryGood": 122,
-    "newWithTags": 15
+    "newWithoutTags": 15,
+    "veryGood": 48,
+    "newWithTags": 6
   },
-  "deliveredAlerts": 157,
+  "deliveredAlerts": 69,
   "deliveredByCondition": {
-    "newWithoutTags": 20,
-    "veryGood": 122,
-    "newWithTags": 15
+    "newWithoutTags": 15,
+    "veryGood": 48,
+    "newWithTags": 6
   },
-  "duplicateSuppressed": 11,
+  "duplicateSuppressed": 5,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -67,16 +67,13 @@
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 6,
+  "detailFetches": 4,
   "rejects": {
-    "price": 52,
-    "condition": 45,
-    "recovery-no-fresh-signal": 33,
-    "keyword": 19,
-    "size": 5,
-    "weak-margin": 2,
-    "detail-budget-exhausted": 7,
-    "score": 1
+    "keyword": 10,
+    "recovery-no-fresh-signal": 77,
+    "price": 29,
+    "condition": 31,
+    "size": 2
   },
   "failures": {}
 }
