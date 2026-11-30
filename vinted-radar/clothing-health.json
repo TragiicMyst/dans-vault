@@ -1,37 +1,39 @@
 {
-  "generatedAt": "2026-11-30T09:20:34.572Z",
-  "stateUpdatedAt": "2026-11-30T09:20:34.572Z",
-  "lastAttemptAt": "2026-11-30T09:20:34.572Z",
-  "lastScanAt": "2026-11-30T09:20:34.572Z",
+  "generatedAt": "2026-11-30T10:40:21.225Z",
+  "stateUpdatedAt": "2026-11-30T10:40:21.225Z",
+  "lastAttemptAt": "2026-11-30T10:40:21.225Z",
+  "lastScanAt": "2026-11-30T10:40:21.225Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike ACG Wolf Tree::nike acg wolf tree",
-    "Nike Club Fleece Crew::nike club fleece crew",
-    "Nike Running Division Jacket::nike running division jacket",
-    "Jordan Flight Fleece Joggers::jordan flight fleece joggers",
-    "Nike ACG Tuff Fleece::nike acg tuff fleece",
-    "Nike Solo Swoosh Crew::nike solo swoosh sweatshirt"
+    "Nike Miler Repel Jacket::nike miler repel jacket",
+    "Nike Solo Swoosh Joggers::nike solo swoosh joggers",
+    "Nike Stride Running Jacket::nike stride running jacket",
+    "Nike T-Shirt::nike t shirt",
+    "Nike Long Sleeve Top::nike long sleeve top",
+    "Nike Polo::nike polo"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1334,
-  "catalogItems": 775,
-  "candidateItems": 397,
-  "freshItems": 23,
-  "qualifyingAlerts": 15,
+  "catalogMarkers": 1344,
+  "catalogItems": 900,
+  "candidateItems": 361,
+  "freshItems": 127,
+  "qualifyingAlerts": 67,
   "qualifyingByCondition": {
-    "veryGood": 13,
-    "newWithoutTags": 2
+    "veryGood": 51,
+    "newWithTags": 11,
+    "newWithoutTags": 5
   },
-  "deliveredAlerts": 15,
+  "deliveredAlerts": 67,
   "deliveredByCondition": {
-    "veryGood": 13,
-    "newWithoutTags": 2
+    "veryGood": 51,
+    "newWithTags": 11,
+    "newWithoutTags": 5
   },
-  "duplicateSuppressed": 121,
+  "duplicateSuppressed": 71,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -65,11 +67,14 @@
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 0,
+  "detailFetches": 6,
   "rejects": {
-    "recovery-no-fresh-signal": 253,
-    "keyword": 1,
-    "condition": 7
+    "condition": 26,
+    "price": 17,
+    "recovery-no-fresh-signal": 163,
+    "size": 6,
+    "keyword": 8,
+    "detail-budget-exhausted": 3
   },
   "failures": {}
 }
