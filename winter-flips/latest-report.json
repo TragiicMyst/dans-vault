@@ -2,29 +2,65 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-01T23:43:41.962Z",
+    "startedAt": "2026-12-02T18:35:57.643Z",
     "searchGroups": [
-      "tnf-1996-nuptse:north-face-nuptse-700",
-      "tnf-1996-nuptse:north-face-1996-nuptse",
-      "tnf-himalayan:north-face-himalayan-puffer",
-      "tnf-himalayan:north-face-hmlyn-parka",
-      "tnf-baltoro:north-face-baltoro-jacket",
-      "tnf-summit-down:north-face-summit-series-down",
-      "rab-microlight:rab-microlight-alpine",
-      "rab-neutrino:rab-neutrino-pro"
+      "hunter:north-face-coat",
+      "hunter:north-face-puffer",
+      "hunter:north-face-700",
+      "hunter:mens-north-face-jacket",
+      "hunter:rab-puffer",
+      "hunter:rab-down-jacket",
+      "hunter:patagonia-puffer",
+      "hunter:arcteryx-jacket"
     ],
-    "vintedItems": 203,
-    "freshItems": 8,
+    "vintedItems": 280,
+    "freshItems": 109,
     "freshByAge": 0,
-    "freshByNewId": 8,
+    "freshByNewId": 109,
     "bootstrapBlocked": 0,
-    "staleBlocked": 0,
-    "candidates": 8,
-    "alerts": 0,
+    "staleBlocked": 21,
+    "candidates": 20,
+    "alerts": 2,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-02T18:36:04.802Z",
+      "platform": "VINTED",
+      "id": "11055221048",
+      "title": "microlight rab jacket",
+      "url": "https://www.vinted.co.uk/items/11055221048-microlight-rab-jacket",
+      "modelId": "rab-microlight",
+      "buyPrice": 7,
+      "estimatedNetProfit": 60.4,
+      "roi": 862.86,
+      "score": 93
+    },
+    {
+      "at": "2026-12-02T18:36:04.181Z",
+      "platform": "VINTED",
+      "id": "11060693651",
+      "title": "rab microlight alpine down jacket black",
+      "url": "https://www.vinted.co.uk/items/11060693651-rab-microlight-alpine-down-jacket-black",
+      "modelId": "rab-microlight",
+      "buyPrice": 4,
+      "estimatedNetProfit": 56.81,
+      "roi": 1420.25,
+      "score": 93
+    },
+    {
+      "at": "2026-12-02T18:33:02.739Z",
+      "platform": "VINTED",
+      "id": "11057714891",
+      "title": "nike therma fit puffer jacket",
+      "url": "https://www.vinted.co.uk/items/11057714891-nike-therma-fit-puffer-jacket",
+      "modelId": "nike-puffer",
+      "buyPrice": 3,
+      "estimatedNetProfit": 42.08,
+      "roi": 1402.67,
+      "score": 92
+    },
     {
       "at": "2026-12-01T23:40:51.936Z",
       "platform": "VINTED",
@@ -227,42 +263,6 @@
       "buyPrice": 5,
       "estimatedNetProfit": 40.02,
       "roi": 800.4,
-      "score": 92
-    },
-    {
-      "at": "2026-11-30T14:36:41.717Z",
-      "platform": "VINTED",
-      "id": "11031381833",
-      "title": "bnwt nike puffer jacket hooded coat black grey kids size l 147 158 cm",
-      "url": "https://www.vinted.co.uk/items/11031381833-bnwt-nike-puffer-jacket-hooded-coat-black-grey-kids-size-l-147-158-cm",
-      "modelId": "nike-puffer",
-      "buyPrice": 2,
-      "estimatedNetProfit": 58.92,
-      "roi": 2946,
-      "score": 92
-    },
-    {
-      "at": "2026-11-30T14:36:40.997Z",
-      "platform": "VINTED",
-      "id": "11032496284",
-      "title": "womens nike puffer jacket",
-      "url": "https://www.vinted.co.uk/items/11032496284-womens-nike-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 3,
-      "estimatedNetProfit": 55.36,
-      "roi": 1845.33,
-      "score": 92
-    },
-    {
-      "at": "2026-11-30T14:36:40.300Z",
-      "platform": "VINTED",
-      "id": "11033316603",
-      "title": "girls nike puffer coat large",
-      "url": "https://www.vinted.co.uk/items/11033316603-girls-nike-puffer-coat-large",
-      "modelId": "nike-puffer",
-      "buyPrice": 10,
-      "estimatedNetProfit": 47.98,
-      "roi": 479.8,
       "score": 92
     }
   ]
