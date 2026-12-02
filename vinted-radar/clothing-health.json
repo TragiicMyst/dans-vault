@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-02T09:10:01.247Z",
-  "stateUpdatedAt": "2026-12-02T09:10:01.247Z",
-  "lastAttemptAt": "2026-12-02T09:10:01.247Z",
-  "lastScanAt": "2026-12-02T09:10:01.247Z",
+  "generatedAt": "2026-12-02T11:14:31.915Z",
+  "stateUpdatedAt": "2026-12-02T11:14:31.915Z",
+  "lastAttemptAt": "2026-12-02T11:14:31.915Z",
+  "lastScanAt": "2026-12-02T11:14:31.915Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Track Jacket::nike track jacket",
-    "Nike Joggers::nike joggers",
-    "Nike Trousers::nike trousers",
-    "Nike Sportswear Hoodie::nike sportswear hoodie",
-    "Nike Sportswear Jacket::nike sportswear jacket",
-    "Nike Tech Fleece Windrunner::nike tech fleece windrunner"
+    "Nike Puffer Jacket::nike puffer jacket",
+    "Nike NOCTA Track Jacket::nike nocta track jacket",
+    "Nike Miler Shorts::nike miler shorts",
+    "Nike Tech Fleece Full-Zip Hoodie::nike tech fleece full zip hoodie",
+    "Nike ACG Canwell Glacier Jacket::nike acg canwell glacier",
+    "Nike Strike Tracksuit::nike strike tracksuit"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1440,
-  "catalogItems": 992,
+  "catalogMarkers": 1258,
+  "catalogItems": 704,
   "candidateItems": 258,
-  "freshItems": 222,
-  "qualifyingAlerts": 140,
+  "freshItems": 132,
+  "qualifyingAlerts": 85,
   "qualifyingByCondition": {
-    "veryGood": 107,
-    "newWithTags": 17,
-    "newWithoutTags": 16
+    "veryGood": 70,
+    "newWithTags": 6,
+    "newWithoutTags": 9
   },
-  "deliveredAlerts": 140,
+  "deliveredAlerts": 85,
   "deliveredByCondition": {
-    "veryGood": 107,
-    "newWithTags": 17,
-    "newWithoutTags": 16
+    "veryGood": 70,
+    "newWithTags": 6,
+    "newWithoutTags": 9
   },
-  "duplicateSuppressed": 2,
+  "duplicateSuppressed": 48,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -67,13 +67,15 @@
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 1,
+  "detailFetches": 6,
   "rejects": {
-    "price": 26,
-    "condition": 46,
-    "recovery-no-fresh-signal": 34,
-    "keyword": 9,
-    "clothing-variety-cap": 1
+    "condition": 19,
+    "recovery-no-fresh-signal": 78,
+    "size": 5,
+    "price": 6,
+    "keyword": 5,
+    "detail-budget-exhausted": 11,
+    "weak-margin": 1
   },
   "failures": {}
 }
