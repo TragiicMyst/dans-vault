@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-04T08:25:20.678Z",
-  "stateUpdatedAt": "2026-12-04T08:25:20.678Z",
-  "lastAttemptAt": "2026-12-04T08:25:20.678Z",
-  "lastScanAt": "2026-12-04T08:25:20.678Z",
+  "generatedAt": "2026-12-04T16:19:14.976Z",
+  "stateUpdatedAt": "2026-12-04T16:19:14.976Z",
+  "lastAttemptAt": "2026-12-04T16:19:14.976Z",
+  "lastScanAt": "2026-12-04T16:19:14.976Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Windrunner Jacket::nike windrunner jacket",
-    "Nike NOCTA Tracksuit::nike nocta tracksuit",
-    "Nike Miler Challenger Running Set::nike miler challenger set",
-    "Nike Football Tech Fleece::nike football tech fleece",
-    "Nike ACG GORE-TEX Jacket::nike acg gore tex jacket",
-    "Nike Club Fleece Full-Zip Hoodie::nike club fleece full zip hoodie"
+    "Nike Strike Top Shorts Set::nike strike top shorts set",
+    "Nike Club Fleece Joggers::nike club fleece joggers",
+    "Nike Sportswear Winterised Jacket::nike sportswear winterised jacket",
+    "Nike NOCTA Joggers::nike nocta joggers",
+    "Nike ACG Fleece::nike acg fleece",
+    "Nike Club Fleece Open-Hem Trousers::nike club fleece open hem trousers"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1728,
-  "catalogItems": 833,
-  "candidateItems": 389,
-  "freshItems": 126,
-  "qualifyingAlerts": 95,
+  "catalogMarkers": 1033,
+  "catalogItems": 550,
+  "candidateItems": 257,
+  "freshItems": 153,
+  "qualifyingAlerts": 88,
   "qualifyingByCondition": {
-    "veryGood": 70,
-    "newWithoutTags": 12,
-    "newWithTags": 13
+    "newWithoutTags": 8,
+    "veryGood": 55,
+    "newWithTags": 25
   },
-  "deliveredAlerts": 95,
+  "deliveredAlerts": 88,
   "deliveredByCondition": {
-    "veryGood": 70,
-    "newWithoutTags": 12,
-    "newWithTags": 13
+    "newWithoutTags": 8,
+    "veryGood": 55,
+    "newWithTags": 25
   },
-  "duplicateSuppressed": 87,
+  "duplicateSuppressed": 41,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,12 +69,11 @@
   "pendingDeliveries": 0,
   "detailFetches": 3,
   "rejects": {
-    "recovery-no-fresh-signal": 176,
-    "condition": 19,
-    "price": 5,
-    "keyword": 4,
-    "size": 2,
-    "weak-margin": 1
+    "price": 15,
+    "recovery-no-fresh-signal": 63,
+    "condition": 34,
+    "keyword": 14,
+    "size": 2
   },
   "failures": {}
 }
