@@ -2,29 +2,65 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-04T10:07:44.216Z",
+    "startedAt": "2026-12-04T19:01:21.393Z",
     "searchGroups": [
-      "hunter:polo-puffer-jacket",
-      "hunter:nike-puffer-jacket",
-      "hunter:berghaus-puffer",
-      "hunter:napapijri-jacket",
-      "tnf-1996-nuptse:north-face-nuptse-700",
-      "tnf-1996-nuptse:north-face-1996-nuptse",
-      "tnf-himalayan:north-face-himalayan-puffer",
-      "tnf-himalayan:north-face-hmlyn-parka"
+      "berghaus-down:berghaus-down-jacket",
+      "berghaus-down:berghaus-puffer-jacket",
+      "napapijri-skidoo:napapijri-skidoo-jacket",
+      "napapijri-skidoo:napapijri-rainforest-winter",
+      "hunter:north-face-coat",
+      "hunter:north-face-puffer",
+      "hunter:north-face-700",
+      "hunter:mens-north-face-jacket"
     ],
-    "vintedItems": 254,
-    "freshItems": 24,
+    "vintedItems": 274,
+    "freshItems": 83,
     "freshByAge": 0,
-    "freshByNewId": 24,
+    "freshByNewId": 83,
     "bootstrapBlocked": 0,
-    "staleBlocked": 20,
-    "candidates": 4,
-    "alerts": 1,
+    "staleBlocked": 5,
+    "candidates": 18,
+    "alerts": 2,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-04T19:01:27.177Z",
+      "platform": "VINTED",
+      "id": "11085776054",
+      "title": "napapijri rainforest winter anorak jacket age 16",
+      "url": "https://www.vinted.co.uk/items/11085776054-napapijri-rainforest-winter-anorak-jacket-age-16",
+      "modelId": "napapijri-skidoo",
+      "buyPrice": 1,
+      "estimatedNetProfit": 68.27,
+      "roi": 6827,
+      "score": 86
+    },
+    {
+      "at": "2026-12-04T19:01:25.270Z",
+      "platform": "VINTED",
+      "id": "11086915488",
+      "title": "napapijri womens skidoo premium anorak sz xl bnwt",
+      "url": "https://www.vinted.co.uk/items/11086915488-napapijri-womens-skidoo-premium-anorak-sz-xl-bnwt",
+      "modelId": "napapijri-skidoo",
+      "buyPrice": 1,
+      "estimatedNetProfit": 73.64,
+      "roi": 7364,
+      "score": 91
+    },
+    {
+      "at": "2026-12-04T18:55:26.050Z",
+      "platform": "VINTED",
+      "id": "11085439848",
+      "title": "rab microlight alpine jacket down medium black",
+      "url": "https://www.vinted.co.uk/items/11085439848-rab-microlight-alpine-jacket-down-medium-black",
+      "modelId": "rab-microlight",
+      "buyPrice": 6,
+      "estimatedNetProfit": 64.34,
+      "roi": 1072.33,
+      "score": 93
+    },
     {
       "at": "2026-12-04T10:07:47.092Z",
       "platform": "VINTED",
@@ -228,42 +264,6 @@
       "estimatedNetProfit": 60.4,
       "roi": 862.86,
       "score": 93
-    },
-    {
-      "at": "2026-12-02T18:36:04.181Z",
-      "platform": "VINTED",
-      "id": "11060693651",
-      "title": "rab microlight alpine down jacket black",
-      "url": "https://www.vinted.co.uk/items/11060693651-rab-microlight-alpine-down-jacket-black",
-      "modelId": "rab-microlight",
-      "buyPrice": 4,
-      "estimatedNetProfit": 56.81,
-      "roi": 1420.25,
-      "score": 93
-    },
-    {
-      "at": "2026-12-02T18:33:02.739Z",
-      "platform": "VINTED",
-      "id": "11057714891",
-      "title": "nike therma fit puffer jacket",
-      "url": "https://www.vinted.co.uk/items/11057714891-nike-therma-fit-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 3,
-      "estimatedNetProfit": 42.08,
-      "roi": 1402.67,
-      "score": 92
-    },
-    {
-      "at": "2026-12-01T23:40:51.936Z",
-      "platform": "VINTED",
-      "id": "11050097953",
-      "title": "nike puffer bomber jacket khaki green",
-      "url": "https://www.vinted.co.uk/items/11050097953-nike-puffer-bomber-jacket-khaki-green",
-      "modelId": "nike-puffer",
-      "buyPrice": 2,
-      "estimatedNetProfit": 54.11,
-      "roi": 2705.5,
-      "score": 92
     }
   ]
 }
