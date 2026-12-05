@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-05T08:01:20.049Z",
-  "stateUpdatedAt": "2026-12-05T08:01:20.049Z",
-  "lastAttemptAt": "2026-12-05T08:01:20.049Z",
-  "lastScanAt": "2026-12-05T08:01:20.049Z",
+  "generatedAt": "2026-12-05T13:47:39.001Z",
+  "stateUpdatedAt": "2026-12-05T13:47:39.001Z",
+  "lastAttemptAt": "2026-12-05T13:47:39.001Z",
+  "lastScanAt": "2026-12-05T13:47:39.001Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Bomber Jacket::nike bomber jacket",
-    "Nike Coat::nike coat",
-    "Nike Shorts::nike shorts",
-    "Nike Cargo Trousers::nike cargo trousers",
-    "Nike Track Pants::nike track pants",
-    "Nike Woven Trousers::nike woven trousers"
+    "Nike Tracksuit::nike tracksuit",
+    "Nike Vintage Clothing::vintage nike",
+    "Nike SB Clothing::nike sb clothing",
+    "Nike Vest::nike vest",
+    "Nike Air Max Hoodie::nike air max hoodie",
+    "Nike Zip Hoodie::nike zip hoodie"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
   "catalogMarkers": 1344,
-  "catalogItems": 1096,
-  "candidateItems": 316,
-  "freshItems": 251,
-  "qualifyingAlerts": 135,
+  "catalogItems": 983,
+  "candidateItems": 309,
+  "freshItems": 261,
+  "qualifyingAlerts": 130,
   "qualifyingByCondition": {
-    "veryGood": 100,
-    "newWithTags": 20,
-    "newWithoutTags": 15
+    "veryGood": 113,
+    "newWithoutTags": 13,
+    "newWithTags": 4
   },
-  "deliveredAlerts": 135,
+  "deliveredAlerts": 130,
   "deliveredByCondition": {
-    "veryGood": 100,
-    "newWithTags": 20,
-    "newWithoutTags": 15
+    "veryGood": 113,
+    "newWithoutTags": 13,
+    "newWithTags": 4
   },
-  "duplicateSuppressed": 18,
+  "duplicateSuppressed": 6,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,12 +69,12 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "recovery-no-fresh-signal": 47,
-    "price": 57,
-    "condition": 41,
+    "condition": 63,
+    "recovery-no-fresh-signal": 42,
+    "price": 37,
+    "keyword": 8,
     "size": 6,
-    "keyword": 7,
-    "detail-budget-exhausted": 5
+    "detail-budget-exhausted": 17
   },
   "failures": {}
 }
