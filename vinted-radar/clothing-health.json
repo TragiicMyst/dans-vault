@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-05T04:38:27.653Z",
-  "stateUpdatedAt": "2026-12-05T04:38:27.653Z",
-  "lastAttemptAt": "2026-12-05T04:38:27.653Z",
-  "lastScanAt": "2026-12-05T04:38:27.653Z",
+  "generatedAt": "2026-12-05T08:01:20.049Z",
+  "stateUpdatedAt": "2026-12-05T08:01:20.049Z",
+  "lastAttemptAt": "2026-12-05T08:01:20.049Z",
+  "lastScanAt": "2026-12-05T08:01:20.049Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Fleece::nike fleece",
-    "Nike Gilet::nike gilet",
-    "Nike Windbreaker::nike windbreaker",
-    "Nike Anorak::nike anorak",
-    "Nike Rain Jacket::nike rain jacket",
-    "Nike Woven Jacket::nike woven jacket"
+    "Nike Bomber Jacket::nike bomber jacket",
+    "Nike Coat::nike coat",
+    "Nike Shorts::nike shorts",
+    "Nike Cargo Trousers::nike cargo trousers",
+    "Nike Track Pants::nike track pants",
+    "Nike Woven Trousers::nike woven trousers"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
   "catalogMarkers": 1344,
-  "catalogItems": 1112,
-  "candidateItems": 268,
-  "freshItems": 222,
-  "qualifyingAlerts": 128,
+  "catalogItems": 1096,
+  "candidateItems": 316,
+  "freshItems": 251,
+  "qualifyingAlerts": 135,
   "qualifyingByCondition": {
-    "veryGood": 95,
-    "newWithoutTags": 14,
-    "newWithTags": 19
+    "veryGood": 100,
+    "newWithTags": 20,
+    "newWithoutTags": 15
   },
-  "deliveredAlerts": 128,
+  "deliveredAlerts": 135,
   "deliveredByCondition": {
-    "veryGood": 95,
-    "newWithoutTags": 14,
-    "newWithTags": 19
+    "veryGood": 100,
+    "newWithTags": 20,
+    "newWithoutTags": 15
   },
-  "duplicateSuppressed": 5,
+  "duplicateSuppressed": 18,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,13 +69,12 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "recovery-no-fresh-signal": 41,
-    "price": 36,
+    "recovery-no-fresh-signal": 47,
+    "price": 57,
+    "condition": 41,
     "size": 6,
-    "keyword": 10,
-    "condition": 36,
-    "score": 2,
-    "detail-budget-exhausted": 4
+    "keyword": 7,
+    "detail-budget-exhausted": 5
   },
   "failures": {}
 }
