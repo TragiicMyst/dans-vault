@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-05T13:47:39.001Z",
-  "stateUpdatedAt": "2026-12-05T13:47:39.001Z",
-  "lastAttemptAt": "2026-12-05T13:47:39.001Z",
-  "lastScanAt": "2026-12-05T13:47:39.001Z",
+  "generatedAt": "2026-12-05T17:06:59.014Z",
+  "stateUpdatedAt": "2026-12-05T17:06:59.014Z",
+  "lastAttemptAt": "2026-12-05T17:06:59.014Z",
+  "lastScanAt": "2026-12-05T17:06:59.014Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Tracksuit::nike tracksuit",
-    "Nike Vintage Clothing::vintage nike",
-    "Nike SB Clothing::nike sb clothing",
-    "Nike Vest::nike vest",
-    "Nike Air Max Hoodie::nike air max hoodie",
-    "Nike Zip Hoodie::nike zip hoodie"
+    "Nike Hoodie::nike hoodie",
+    "Nike Sweatshirt::nike sweatshirt",
+    "Nike Track Jacket::nike track jacket",
+    "Nike Joggers::nike joggers",
+    "Nike Trousers::nike trousers",
+    "Nike Sportswear Hoodie::nike sportswear hoodie"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
   "catalogMarkers": 1344,
-  "catalogItems": 983,
-  "candidateItems": 309,
-  "freshItems": 261,
-  "qualifyingAlerts": 130,
+  "catalogItems": 1058,
+  "candidateItems": 241,
+  "freshItems": 204,
+  "qualifyingAlerts": 111,
   "qualifyingByCondition": {
-    "veryGood": 113,
-    "newWithoutTags": 13,
-    "newWithTags": 4
+    "veryGood": 96,
+    "newWithoutTags": 8,
+    "newWithTags": 7
   },
-  "deliveredAlerts": 130,
+  "deliveredAlerts": 111,
   "deliveredByCondition": {
-    "veryGood": 113,
-    "newWithoutTags": 13,
-    "newWithTags": 4
+    "veryGood": 96,
+    "newWithoutTags": 8,
+    "newWithTags": 7
   },
   "duplicateSuppressed": 6,
   "discordFailures": 0,
@@ -69,12 +69,13 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "condition": 63,
-    "recovery-no-fresh-signal": 42,
-    "price": 37,
-    "keyword": 8,
-    "size": 6,
-    "detail-budget-exhausted": 17
+    "price": 24,
+    "size": 5,
+    "recovery-no-fresh-signal": 31,
+    "condition": 50,
+    "keyword": 3,
+    "weak-margin": 1,
+    "detail-budget-exhausted": 10
   },
   "failures": {}
 }
