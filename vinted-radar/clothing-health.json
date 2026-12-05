@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-04T23:23:51.233Z",
-  "stateUpdatedAt": "2026-12-04T23:23:51.233Z",
-  "lastAttemptAt": "2026-12-04T23:23:51.233Z",
-  "lastScanAt": "2026-12-04T23:23:51.233Z",
+  "generatedAt": "2026-12-05T00:07:51.173Z",
+  "stateUpdatedAt": "2026-12-05T00:07:51.173Z",
+  "lastAttemptAt": "2026-12-05T00:07:51.173Z",
+  "lastScanAt": "2026-12-05T00:07:51.173Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike ACG Tuff Fleece::nike acg tuff fleece",
-    "Nike Solo Swoosh Crew::nike solo swoosh sweatshirt",
-    "Nike Miler Repel Jacket::nike miler repel jacket",
-    "Nike Solo Swoosh Joggers::nike solo swoosh joggers",
-    "Nike Stride Running Jacket::nike stride running jacket",
-    "Nike T-Shirt::nike t shirt"
+    "Nike Long Sleeve Top::nike long sleeve top",
+    "Nike Polo::nike polo",
+    "Nike Football Shirt::nike football shirt",
+    "Nike Training Top::nike training top",
+    "Nike Dri-FIT Top::nike dri fit top",
+    "Nike Quarter Zip::nike quarter zip"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1368,
-  "catalogItems": 792,
-  "candidateItems": 398,
-  "freshItems": 149,
-  "qualifyingAlerts": 85,
+  "catalogMarkers": 1344,
+  "catalogItems": 1022,
+  "candidateItems": 331,
+  "freshItems": 272,
+  "qualifyingAlerts": 156,
   "qualifyingByCondition": {
-    "veryGood": 53,
-    "newWithTags": 21,
-    "newWithoutTags": 11
+    "veryGood": 115,
+    "newWithoutTags": 17,
+    "newWithTags": 24
   },
-  "deliveredAlerts": 85,
+  "deliveredAlerts": 156,
   "deliveredByCondition": {
-    "veryGood": 53,
-    "newWithTags": 21,
-    "newWithoutTags": 11
+    "veryGood": 115,
+    "newWithoutTags": 17,
+    "newWithTags": 24
   },
-  "duplicateSuppressed": 108,
+  "duplicateSuppressed": 17,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -67,13 +67,15 @@
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 5,
+  "detailFetches": 6,
   "rejects": {
-    "price": 26,
-    "recovery-no-fresh-signal": 141,
-    "condition": 26,
-    "keyword": 7,
-    "size": 5
+    "recovery-no-fresh-signal": 42,
+    "price": 45,
+    "condition": 48,
+    "size": 5,
+    "keyword": 13,
+    "weak-margin": 1,
+    "detail-budget-exhausted": 4
   },
   "failures": {}
 }
