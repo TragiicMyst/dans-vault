@@ -3,11 +3,6 @@
   "history": {
     "tnf-1996-nuptse:north-face-nuptse-700": [
       {
-        "at": "2026-11-22T19:58:59.611Z",
-        "count": 35,
-        "median": 120
-      },
-      {
         "at": "2026-11-23T00:47:32.177Z",
         "count": 35,
         "median": 120
@@ -116,14 +111,14 @@
         "at": "2026-12-06T16:58:24.403Z",
         "count": 35,
         "median": 90
+      },
+      {
+        "at": "2026-12-06T23:14:59.096Z",
+        "count": 35,
+        "median": 100
       }
     ],
     "tnf-1996-nuptse:north-face-1996-nuptse": [
-      {
-        "at": "2026-11-22T19:58:59.611Z",
-        "count": 35,
-        "median": 139
-      },
       {
         "at": "2026-11-23T00:47:32.177Z",
         "count": 35,
@@ -233,14 +228,14 @@
         "at": "2026-12-06T16:58:24.403Z",
         "count": 35,
         "median": 83
+      },
+      {
+        "at": "2026-12-06T23:14:59.096Z",
+        "count": 35,
+        "median": 90
       }
     ],
     "tnf-himalayan:north-face-himalayan-puffer": [
-      {
-        "at": "2026-11-22T19:58:59.611Z",
-        "count": 35,
-        "median": 150
-      },
       {
         "at": "2026-11-23T08:16:02.418Z",
         "count": 35,
@@ -350,14 +345,14 @@
         "at": "2026-12-06T16:58:24.403Z",
         "count": 35,
         "median": 27
+      },
+      {
+        "at": "2026-12-06T23:14:59.096Z",
+        "count": 35,
+        "median": 28
       }
     ],
     "tnf-himalayan:north-face-hmlyn-parka": [
-      {
-        "at": "2026-11-22T19:58:59.611Z",
-        "count": 11,
-        "median": 180
-      },
       {
         "at": "2026-11-23T08:16:02.418Z",
         "count": 11,
@@ -467,14 +462,14 @@
         "at": "2026-12-06T16:58:24.403Z",
         "count": 9,
         "median": 0
+      },
+      {
+        "at": "2026-12-06T23:14:59.096Z",
+        "count": 9,
+        "median": 0
       }
     ],
     "tnf-baltoro:north-face-baltoro-jacket": [
-      {
-        "at": "2026-11-22T19:58:59.611Z",
-        "count": 16,
-        "median": 295
-      },
       {
         "at": "2026-11-23T08:16:02.418Z",
         "count": 17,
@@ -584,14 +579,14 @@
         "at": "2026-12-06T17:01:24.435Z",
         "count": 18,
         "median": 33
+      },
+      {
+        "at": "2026-12-06T23:14:59.096Z",
+        "count": 18,
+        "median": 33
       }
     ],
     "tnf-summit-down:north-face-summit-series-down": [
-      {
-        "at": "2026-11-22T19:58:59.611Z",
-        "count": 35,
-        "median": 155
-      },
       {
         "at": "2026-11-23T08:16:02.418Z",
         "count": 35,
@@ -701,14 +696,14 @@
         "at": "2026-12-06T17:01:24.435Z",
         "count": 35,
         "median": 16
+      },
+      {
+        "at": "2026-12-06T23:14:59.096Z",
+        "count": 35,
+        "median": 16
       }
     ],
     "rab-microlight:rab-microlight-alpine": [
-      {
-        "at": "2026-11-22T19:58:59.611Z",
-        "count": 33,
-        "median": 135
-      },
       {
         "at": "2026-11-23T08:16:02.418Z",
         "count": 33,
@@ -822,11 +817,6 @@
     ],
     "rab-neutrino:rab-neutrino-pro": [
       {
-        "at": "2026-11-22T19:58:59.611Z",
-        "count": 5,
-        "median": 230
-      },
-      {
         "at": "2026-11-23T08:16:02.418Z",
         "count": 5,
         "median": 220
@@ -938,11 +928,6 @@
       }
     ],
     "rab-electron:rab-electron-pro": [
-      {
-        "at": "2026-11-22T20:01:59.304Z",
-        "count": 12,
-        "median": 124.97
-      },
       {
         "at": "2026-11-23T08:16:02.418Z",
         "count": 12,
@@ -1056,11 +1041,6 @@
     ],
     "patagonia-down-sweater:patagonia-down-sweater-jacket": [
       {
-        "at": "2026-11-22T20:01:59.304Z",
-        "count": 35,
-        "median": 81.1
-      },
-      {
         "at": "2026-11-23T08:16:02.418Z",
         "count": 35,
         "median": 77.18
@@ -1172,11 +1152,6 @@
       }
     ],
     "patagonia-down-sweater:patagonia-down-sweater-hoody": [
-      {
-        "at": "2026-11-22T20:01:59.304Z",
-        "count": 14,
-        "median": 107.5
-      },
       {
         "at": "2026-11-23T08:19:02.640Z",
         "count": 14,
@@ -1290,11 +1265,6 @@
     ],
     "patagonia-fitz-roy:patagonia-fitz-roy-down": [
       {
-        "at": "2026-11-22T20:01:59.304Z",
-        "count": 5,
-        "median": 230
-      },
-      {
         "at": "2026-11-23T08:19:02.640Z",
         "count": 5,
         "median": 230
@@ -1406,11 +1376,6 @@
       }
     ],
     "arcteryx-cerium:arcteryx-cerium-jacket": [
-      {
-        "at": "2026-11-22T20:01:59.304Z",
-        "count": 25,
-        "median": 225
-      },
       {
         "at": "2026-11-23T08:19:02.640Z",
         "count": 23,
@@ -1524,11 +1489,6 @@
     ],
     "arcteryx-cerium:arc-teryx-cerium": [
       {
-        "at": "2026-11-22T20:01:59.304Z",
-        "count": 35,
-        "median": 200
-      },
-      {
         "at": "2026-11-23T08:19:02.640Z",
         "count": 33,
         "median": 200
@@ -1641,11 +1601,6 @@
     ],
     "arcteryx-thorium:arcteryx-thorium-jacket": [
       {
-        "at": "2026-11-22T20:01:59.304Z",
-        "count": 12,
-        "median": 310
-      },
-      {
         "at": "2026-11-23T08:19:02.640Z",
         "count": 12,
         "median": 310
@@ -1757,11 +1712,6 @@
       }
     ],
     "arcteryx-thorium:arc-teryx-thorium": [
-      {
-        "at": "2026-11-22T20:01:59.304Z",
-        "count": 12,
-        "median": 310
-      },
       {
         "at": "2026-11-23T08:19:02.640Z",
         "count": 12,
@@ -2451,6 +2401,11 @@
         "at": "2026-12-06T08:04:02.915Z",
         "count": 35,
         "median": 11
+      },
+      {
+        "at": "2026-12-06T23:08:59.365Z",
+        "count": 35,
+        "median": 13
       }
     ],
     "berghaus-down:berghaus-puffer-jacket": [
@@ -2563,6 +2518,11 @@
         "at": "2026-12-06T08:04:02.915Z",
         "count": 35,
         "median": 14
+      },
+      {
+        "at": "2026-12-06T23:08:59.365Z",
+        "count": 35,
+        "median": 45
       }
     ],
     "napapijri-skidoo:napapijri-skidoo-jacket": [
@@ -2673,6 +2633,11 @@
       },
       {
         "at": "2026-12-06T08:04:02.915Z",
+        "count": 29,
+        "median": 9
+      },
+      {
+        "at": "2026-12-06T23:08:59.365Z",
         "count": 29,
         "median": 9
       }
@@ -2787,6 +2752,11 @@
         "at": "2026-12-06T08:04:02.915Z",
         "count": 35,
         "median": 12
+      },
+      {
+        "at": "2026-12-06T23:08:59.365Z",
+        "count": 35,
+        "median": 11.5
       }
     ],
     "hunter:north-face-coat": [
@@ -2899,6 +2869,11 @@
         "at": "2026-12-06T08:04:02.915Z",
         "count": 35,
         "median": 48.655
+      },
+      {
+        "at": "2026-12-06T23:08:59.365Z",
+        "count": 35,
+        "median": 65
       }
     ],
     "hunter:north-face-puffer": [
@@ -3011,6 +2986,11 @@
         "at": "2026-12-06T08:04:02.915Z",
         "count": 35,
         "median": 77.85
+      },
+      {
+        "at": "2026-12-06T23:08:59.365Z",
+        "count": 35,
+        "median": 130
       }
     ],
     "hunter:north-face-700": [
@@ -3123,6 +3103,11 @@
         "at": "2026-12-06T08:07:02.555Z",
         "count": 35,
         "median": 10.5
+      },
+      {
+        "at": "2026-12-06T23:08:59.365Z",
+        "count": 35,
+        "median": 80
       }
     ],
     "hunter:mens-north-face-jacket": [
@@ -3235,6 +3220,11 @@
         "at": "2026-12-06T08:07:02.555Z",
         "count": 35,
         "median": 31.14
+      },
+      {
+        "at": "2026-12-06T23:08:59.365Z",
+        "count": 35,
+        "median": 70.03
       }
     ],
     "hunter:rab-puffer": [
@@ -3347,6 +3337,11 @@
         "at": "2026-12-06T08:07:02.555Z",
         "count": 35,
         "median": 14
+      },
+      {
+        "at": "2026-12-06T23:11:59.107Z",
+        "count": 35,
+        "median": 15
       }
     ],
     "hunter:rab-down-jacket": [
@@ -3459,14 +3454,14 @@
         "at": "2026-12-06T08:07:02.555Z",
         "count": 35,
         "median": 14
+      },
+      {
+        "at": "2026-12-06T23:11:59.107Z",
+        "count": 35,
+        "median": 13.5
       }
     ],
     "hunter:patagonia-puffer": [
-      {
-        "at": "2026-11-22T19:55:59.031Z",
-        "count": 35,
-        "median": 77.24
-      },
       {
         "at": "2026-11-23T00:44:32.264Z",
         "count": 35,
@@ -3576,14 +3571,14 @@
         "at": "2026-12-06T08:07:02.555Z",
         "count": 35,
         "median": 11
+      },
+      {
+        "at": "2026-12-06T23:11:59.107Z",
+        "count": 35,
+        "median": 14
       }
     ],
     "hunter:arcteryx-jacket": [
-      {
-        "at": "2026-11-22T19:55:59.031Z",
-        "count": 35,
-        "median": 125
-      },
       {
         "at": "2026-11-23T00:44:32.264Z",
         "count": 35,
@@ -3693,14 +3688,14 @@
         "at": "2026-12-06T08:07:02.555Z",
         "count": 35,
         "median": 12.5
+      },
+      {
+        "at": "2026-12-06T23:11:59.107Z",
+        "count": 35,
+        "median": 13
       }
     ],
     "hunter:arc-teryx-puffer": [
-      {
-        "at": "2026-11-22T19:55:59.031Z",
-        "count": 35,
-        "median": 210
-      },
       {
         "at": "2026-11-23T00:47:32.177Z",
         "count": 35,
@@ -3810,14 +3805,14 @@
         "at": "2026-12-06T08:07:02.555Z",
         "count": 35,
         "median": 16
+      },
+      {
+        "at": "2026-12-06T23:11:59.107Z",
+        "count": 35,
+        "median": 16
       }
     ],
     "hunter:ralph-lauren-puffer": [
-      {
-        "at": "2026-11-22T19:55:59.031Z",
-        "count": 35,
-        "median": 125
-      },
       {
         "at": "2026-11-23T00:47:32.177Z",
         "count": 35,
@@ -3927,14 +3922,14 @@
         "at": "2026-12-06T08:07:02.555Z",
         "count": 35,
         "median": 14
+      },
+      {
+        "at": "2026-12-06T23:11:59.107Z",
+        "count": 35,
+        "median": 56
       }
     ],
     "hunter:polo-puffer-jacket": [
-      {
-        "at": "2026-11-22T19:55:59.031Z",
-        "count": 35,
-        "median": 67.5
-      },
       {
         "at": "2026-11-23T00:47:32.177Z",
         "count": 35,
@@ -4044,14 +4039,14 @@
         "at": "2026-12-06T16:58:24.403Z",
         "count": 35,
         "median": 42
+      },
+      {
+        "at": "2026-12-06T23:11:59.107Z",
+        "count": 35,
+        "median": 42.5
       }
     ],
     "hunter:nike-puffer-jacket": [
-      {
-        "at": "2026-11-22T19:55:59.031Z",
-        "count": 35,
-        "median": 47.5
-      },
       {
         "at": "2026-11-23T00:47:32.177Z",
         "count": 35,
@@ -4161,14 +4156,14 @@
         "at": "2026-12-06T16:58:24.403Z",
         "count": 35,
         "median": 42
+      },
+      {
+        "at": "2026-12-06T23:11:59.107Z",
+        "count": 35,
+        "median": 37.5
       }
     ],
     "hunter:berghaus-puffer": [
-      {
-        "at": "2026-11-22T19:55:59.031Z",
-        "count": 35,
-        "median": 60
-      },
       {
         "at": "2026-11-23T00:47:32.177Z",
         "count": 35,
@@ -4278,14 +4273,14 @@
         "at": "2026-12-06T16:58:24.403Z",
         "count": 35,
         "median": 45
+      },
+      {
+        "at": "2026-12-06T23:14:59.096Z",
+        "count": 35,
+        "median": 45
       }
     ],
     "hunter:napapijri-jacket": [
-      {
-        "at": "2026-11-22T19:55:59.031Z",
-        "count": 35,
-        "median": 65
-      },
       {
         "at": "2026-11-23T00:47:32.177Z",
         "count": 35,
@@ -4395,11 +4390,16 @@
         "at": "2026-12-06T16:58:24.403Z",
         "count": 35,
         "median": 59
+      },
+      {
+        "at": "2026-12-06T23:14:59.096Z",
+        "count": 35,
+        "median": 50
       }
     ]
   },
   "momentumAlerts": {
     "tnf-himalayan:north-face-hmlyn-parka": "2026-10-27T14:46:21.578Z"
   },
-  "lastRunAt": "2026-12-06T17:04:39.673Z"
+  "lastRunAt": "2026-12-06T23:15:11.355Z"
 }

@@ -2,29 +2,65 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-06T17:04:24.820Z",
+    "startedAt": "2026-12-06T23:14:59.096Z",
     "searchGroups": [
-      "arcteryx-cerium:arcteryx-cerium-jacket",
-      "arcteryx-cerium:arc-teryx-cerium",
-      "arcteryx-thorium:arcteryx-thorium-jacket",
-      "arcteryx-thorium:arc-teryx-thorium",
-      "ralph-lauren-puffer:ralph-lauren-puffer-jacket",
-      "ralph-lauren-puffer:polo-ralph-lauren-down-jacket",
-      "nike-puffer:nike-puffer-jacket-mens",
-      "nike-puffer:nike-down-jacket"
+      "hunter:berghaus-puffer",
+      "hunter:napapijri-jacket",
+      "tnf-1996-nuptse:north-face-nuptse-700",
+      "tnf-1996-nuptse:north-face-1996-nuptse",
+      "tnf-himalayan:north-face-himalayan-puffer",
+      "tnf-himalayan:north-face-hmlyn-parka",
+      "tnf-baltoro:north-face-baltoro-jacket",
+      "tnf-summit-down:north-face-summit-series-down"
     ],
-    "vintedItems": 219,
-    "freshItems": 23,
+    "vintedItems": 237,
+    "freshItems": 7,
     "freshByAge": 0,
-    "freshByNewId": 23,
+    "freshByNewId": 7,
     "bootstrapBlocked": 0,
-    "staleBlocked": 1,
-    "candidates": 18,
+    "staleBlocked": 0,
+    "candidates": 3,
     "alerts": 0,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-06T23:12:11.309Z",
+      "platform": "VINTED",
+      "id": "11113604421",
+      "title": "nike puffer jacket",
+      "url": "https://www.vinted.co.uk/items/11113604421-nike-puffer-jacket",
+      "modelId": "nike-puffer",
+      "buyPrice": 20,
+      "estimatedNetProfit": 37.43,
+      "roi": 187.15,
+      "score": 97
+    },
+    {
+      "at": "2026-12-06T23:12:10.572Z",
+      "platform": "VINTED",
+      "id": "11114225437",
+      "title": "nike puffer",
+      "url": "https://www.vinted.co.uk/items/11114225437-nike-puffer",
+      "modelId": "nike-puffer",
+      "buyPrice": 11,
+      "estimatedNetProfit": 46.92,
+      "roi": 426.55,
+      "score": 92
+    },
+    {
+      "at": "2026-12-06T23:12:03.317Z",
+      "platform": "VINTED",
+      "id": "11114938515",
+      "title": "patagonia mens down sweater jacket xl",
+      "url": "https://www.vinted.co.uk/items/11114938515-patagonia-mens-down-sweater-jacket-xl",
+      "modelId": "patagonia-down-sweater",
+      "buyPrice": 3,
+      "estimatedNetProfit": 87.59,
+      "roi": 2919.67,
+      "score": 93
+    },
     {
       "at": "2026-12-06T17:01:33.221Z",
       "platform": "VINTED",
@@ -227,42 +263,6 @@
       "buyPrice": 8,
       "estimatedNetProfit": 63.96,
       "roi": 799.5,
-      "score": 93
-    },
-    {
-      "at": "2026-12-06T00:28:38.146Z",
-      "platform": "VINTED",
-      "id": "11098008647",
-      "title": "rab womens microlight shield waterproof down jacket size m uk 12 nwt",
-      "url": "https://www.vinted.co.uk/items/11098008647-rab-womens-microlight-shield-waterproof-down-jacket-size-m-uk-12-nwt",
-      "modelId": "rab-microlight",
-      "buyPrice": 11,
-      "estimatedNetProfit": 59.07,
-      "roi": 537,
-      "score": 93
-    },
-    {
-      "at": "2026-12-05T18:31:01.226Z",
-      "platform": "VINTED",
-      "id": "11093449778",
-      "title": "patagonia down sweater jacket",
-      "url": "https://www.vinted.co.uk/items/11093449778-patagonia-down-sweater-jacket",
-      "modelId": "patagonia-down-sweater",
-      "buyPrice": 6,
-      "estimatedNetProfit": 86.82,
-      "roi": 1447,
-      "score": 93
-    },
-    {
-      "at": "2026-12-05T18:28:07.707Z",
-      "platform": "VINTED",
-      "id": "11094959128",
-      "title": "rab microlight alpine xl",
-      "url": "https://www.vinted.co.uk/items/11094959128-rab-microlight-alpine-xl",
-      "modelId": "rab-microlight",
-      "buyPrice": 7,
-      "estimatedNetProfit": 66.5,
-      "roi": 950,
       "score": 93
     }
   ]
