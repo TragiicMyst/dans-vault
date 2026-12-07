@@ -2055416,7 +2055416,7 @@
   "sellers": {},
   "images": {},
   "cursor": 4,
-  "updatedAt": "2026-12-07T01:16:08.564Z",
+  "updatedAt": "2026-12-07T02:52:04.911Z",
   "lastRotation": {
     "bot": "clothing",
     "selected": [
@@ -2055857,12 +2055857,12 @@
       }
     },
     "lastScanAt": "2026-12-07T01:16:08.564Z",
-    "lastAttemptAt": "2026-12-07T01:16:08.564Z"
+    "lastAttemptAt": "2026-12-07T02:52:04.911Z"
   },
   "diagnostics": {
     "bot": "clothing",
     "radarVersion": 6,
-    "lastRunAt": "2026-12-07T01:16:08.564Z",
+    "lastRunAt": "2026-12-07T02:52:04.911Z",
     "recoveryMode": true,
     "filterProfile": {
       "freshnessMinutes": 15,
@@ -2055878,80 +2055878,32 @@
     "totalSearchGroups": 81,
     "selectedSearches": [
       "Nike Any Clothing Bargain::nike",
-      "Nike Stride Running Jacket::nike stride running jacket",
-      "Nike T-Shirt::nike t shirt",
-      "Nike Long Sleeve Top::nike long sleeve top",
-      "Nike Polo::nike polo",
-      "Nike Football Shirt::nike football shirt",
-      "Nike Training Top::nike training top"
+      "Nike Dri-FIT Top::nike dri fit top",
+      "Nike Quarter Zip::nike quarter zip",
+      "Nike Fleece::nike fleece",
+      "Nike Gilet::nike gilet",
+      "Nike Windbreaker::nike windbreaker",
+      "Nike Anorak::nike anorak"
     ],
-    "successfulSearches": 7,
-    "failedSearches": 0,
+    "successfulSearches": 0,
+    "failedSearches": 1,
     "confirmedEmptySearches": 0,
-    "catalogMarkers": 1344,
-    "catalogItems": 1032,
-    "candidateItems": 360,
-    "freshItems": 145,
+    "catalogMarkers": 0,
+    "catalogItems": 0,
+    "candidateItems": 0,
+    "freshItems": 0,
     "freshByAge": 0,
-    "freshByNewId": 145,
-    "qualifyingAlerts": 78,
-    "deliveredAlerts": 78,
+    "freshByNewId": 0,
+    "qualifyingAlerts": 0,
+    "deliveredAlerts": 0,
     "discordFailures": 0,
     "pendingDeliveries": 0,
-    "rejects": {
-      "price": 23,
-      "recovery-no-fresh-signal": 189,
-      "size": 6,
-      "condition": 33,
-      "keyword": 4,
-      "weak-margin": 1
+    "rejects": {},
+    "failures": {
+      "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 44s"
     },
-    "failures": {},
-    "healthyScan": true,
-    "detailFetches": 6,
-    "qualifyingByCondition": {
-      "veryGood": 64,
-      "newWithoutTags": 6,
-      "newWithTags": 8
-    },
-    "deliveredByCondition": {
-      "veryGood": 64,
-      "newWithoutTags": 6,
-      "newWithTags": 8
-    },
-    "duplicateSuppressed": 26,
-    "healthReason": "all-selected-searches-completed",
-    "discordRoutes": [
-      {
-        "configuredAs": "newWithoutTags",
-        "webhookId": "1541037387969462303",
-        "channelId": "1541036356384329819",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's NWOT Bot",
-        "detectedCondition": "newWithoutTags",
-        "inspectionError": null
-      },
-      {
-        "configuredAs": "newWithTags",
-        "webhookId": "1541040362997547048",
-        "channelId": "1541040152372183140",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's New With Tags Bot",
-        "detectedCondition": "newWithTags",
-        "inspectionError": null
-      },
-      {
-        "configuredAs": "veryGood",
-        "webhookId": "1541040545483198516",
-        "channelId": "1541040213780992171",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's Very Good Condition Bot",
-        "detectedCondition": "veryGood",
-        "inspectionError": null
-      }
-    ],
-    "discordRouteAutoCorrected": false,
-    "discordRouteWarnings": []
+    "healthyScan": false,
+    "healthReason": "vinted-block-or-challenge"
   },
   "radarVersion": 6,
   "pendingDeliveries": {},
@@ -2109872,5 +2109824,6 @@
     "11117093633": "2026-12-07T01:20:09.161Z",
     "11116150913": "2026-12-07T01:20:11.207Z",
     "11112441585": "2026-12-07T01:20:13.384Z"
-  }
+  },
+  "cooldownUntil": "2026-12-07T02:53:21.582Z"
 }
