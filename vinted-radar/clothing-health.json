@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T02:52:04.911Z",
-  "stateUpdatedAt": "2026-12-07T02:52:04.911Z",
-  "lastAttemptAt": "2026-12-07T02:52:04.911Z",
-  "lastScanAt": "2026-12-07T01:16:08.564Z",
-  "cooldownUntil": "2026-12-07T02:53:21.582Z",
-  "healthyScan": false,
-  "healthReason": "vinted-block-or-challenge",
+  "generatedAt": "2026-12-07T09:58:09.349Z",
+  "stateUpdatedAt": "2026-12-07T09:58:09.349Z",
+  "lastAttemptAt": "2026-12-07T09:58:09.349Z",
+  "lastScanAt": "2026-12-07T09:58:09.349Z",
+  "cooldownUntil": null,
+  "healthyScan": true,
+  "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
     "Nike Dri-FIT Top::nike dri fit top",
@@ -15,25 +15,67 @@
     "Nike Windbreaker::nike windbreaker",
     "Nike Anorak::nike anorak"
   ],
-  "successfulSearches": 0,
-  "failedSearches": 1,
-  "catalogMarkers": 0,
-  "catalogItems": 0,
-  "candidateItems": 0,
-  "freshItems": 0,
-  "qualifyingAlerts": 0,
-  "qualifyingByCondition": {},
-  "deliveredAlerts": 0,
-  "deliveredByCondition": {},
-  "duplicateSuppressed": 0,
+  "successfulSearches": 7,
+  "failedSearches": 0,
+  "catalogMarkers": 1344,
+  "catalogItems": 1027,
+  "candidateItems": 251,
+  "freshItems": 172,
+  "qualifyingAlerts": 108,
+  "qualifyingByCondition": {
+    "veryGood": 92,
+    "newWithTags": 12,
+    "newWithoutTags": 4
+  },
+  "deliveredAlerts": 108,
+  "deliveredByCondition": {
+    "veryGood": 92,
+    "newWithTags": 12,
+    "newWithoutTags": 4
+  },
+  "duplicateSuppressed": 3,
   "discordFailures": 0,
-  "discordRoutes": [],
+  "discordRoutes": [
+    {
+      "configuredAs": "newWithoutTags",
+      "webhookId": "1541037387969462303",
+      "channelId": "1541036356384329819",
+      "guildId": "1540743210488430592",
+      "webhookName": "Dan's NWOT Bot",
+      "detectedCondition": "newWithoutTags",
+      "inspectionError": null
+    },
+    {
+      "configuredAs": "newWithTags",
+      "webhookId": "1541040362997547048",
+      "channelId": "1541040152372183140",
+      "guildId": "1540743210488430592",
+      "webhookName": "Dan's New With Tags Bot",
+      "detectedCondition": "newWithTags",
+      "inspectionError": null
+    },
+    {
+      "configuredAs": "veryGood",
+      "webhookId": "1541040545483198516",
+      "channelId": "1541040213780992171",
+      "guildId": "1540743210488430592",
+      "webhookName": "Dan's Very Good Condition Bot",
+      "detectedCondition": "veryGood",
+      "inspectionError": null
+    }
+  ],
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 0,
-  "rejects": {},
-  "failures": {
-    "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 44s"
-  }
+  "detailFetches": 6,
+  "rejects": {
+    "condition": 20,
+    "recovery-no-fresh-signal": 76,
+    "size": 3,
+    "keyword": 11,
+    "price": 23,
+    "detail-budget-exhausted": 5,
+    "score": 2
+  },
+  "failures": {}
 }
