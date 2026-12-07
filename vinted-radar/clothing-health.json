@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-07T09:58:09.349Z",
-  "stateUpdatedAt": "2026-12-07T09:58:09.349Z",
-  "lastAttemptAt": "2026-12-07T09:58:09.349Z",
-  "lastScanAt": "2026-12-07T09:58:09.349Z",
+  "generatedAt": "2026-12-07T13:05:00.438Z",
+  "stateUpdatedAt": "2026-12-07T13:05:00.438Z",
+  "lastAttemptAt": "2026-12-07T13:05:00.438Z",
+  "lastScanAt": "2026-12-07T13:05:00.438Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Dri-FIT Top::nike dri fit top",
-    "Nike Quarter Zip::nike quarter zip",
-    "Nike Fleece::nike fleece",
-    "Nike Gilet::nike gilet",
-    "Nike Windbreaker::nike windbreaker",
-    "Nike Anorak::nike anorak"
+    "Nike Rain Jacket::nike rain jacket",
+    "Nike Woven Jacket::nike woven jacket",
+    "Nike Bomber Jacket::nike bomber jacket",
+    "Nike Coat::nike coat",
+    "Nike Shorts::nike shorts",
+    "Nike Cargo Trousers::nike cargo trousers"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
   "catalogMarkers": 1344,
-  "catalogItems": 1027,
-  "candidateItems": 251,
-  "freshItems": 172,
-  "qualifyingAlerts": 108,
+  "catalogItems": 1110,
+  "candidateItems": 304,
+  "freshItems": 213,
+  "qualifyingAlerts": 112,
   "qualifyingByCondition": {
-    "veryGood": 92,
-    "newWithTags": 12,
-    "newWithoutTags": 4
+    "veryGood": 89,
+    "newWithoutTags": 11,
+    "newWithTags": 12
   },
-  "deliveredAlerts": 108,
+  "deliveredAlerts": 112,
   "deliveredByCondition": {
-    "veryGood": 92,
-    "newWithTags": 12,
-    "newWithoutTags": 4
+    "veryGood": 89,
+    "newWithoutTags": 11,
+    "newWithTags": 12
   },
-  "duplicateSuppressed": 3,
+  "duplicateSuppressed": 1,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,13 +69,12 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "condition": 20,
-    "recovery-no-fresh-signal": 76,
+    "condition": 32,
+    "price": 40,
+    "recovery-no-fresh-signal": 90,
     "size": 3,
     "keyword": 11,
-    "price": 23,
-    "detail-budget-exhausted": 5,
-    "score": 2
+    "detail-budget-exhausted": 15
   },
   "failures": {}
 }
