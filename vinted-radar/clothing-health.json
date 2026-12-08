@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-08T08:41:27.244Z",
-  "stateUpdatedAt": "2026-12-08T08:41:27.244Z",
-  "lastAttemptAt": "2026-12-08T08:41:27.244Z",
-  "lastScanAt": "2026-12-08T08:41:27.244Z",
+  "generatedAt": "2026-12-08T14:13:44.257Z",
+  "stateUpdatedAt": "2026-12-08T14:13:44.257Z",
+  "lastAttemptAt": "2026-12-08T14:13:44.257Z",
+  "lastScanAt": "2026-12-08T14:13:44.257Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Trousers::nike trousers",
-    "Nike Sportswear Hoodie::nike sportswear hoodie",
-    "Nike Sportswear Jacket::nike sportswear jacket",
-    "Nike Tech Fleece Windrunner::nike tech fleece windrunner",
-    "Nike Puffer Jacket::nike puffer jacket",
-    "Nike NOCTA Track Jacket::nike nocta track jacket"
+    "Nike Miler Shorts::nike miler shorts",
+    "Nike Tech Fleece Full-Zip Hoodie::nike tech fleece full zip hoodie",
+    "Nike ACG Canwell Glacier Jacket::nike acg canwell glacier",
+    "Nike Strike Tracksuit::nike strike tracksuit",
+    "Nike Challenger Shorts::nike challenger shorts",
+    "Nike Tech Fleece Joggers::nike tech fleece joggers"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1390,
-  "catalogItems": 934,
-  "candidateItems": 239,
-  "freshItems": 95,
-  "qualifyingAlerts": 53,
+  "catalogMarkers": 1394,
+  "catalogItems": 692,
+  "candidateItems": 328,
+  "freshItems": 167,
+  "qualifyingAlerts": 104,
   "qualifyingByCondition": {
-    "veryGood": 32,
-    "newWithTags": 13,
-    "newWithoutTags": 8
+    "veryGood": 68,
+    "newWithTags": 21,
+    "newWithoutTags": 15
   },
-  "deliveredAlerts": 53,
+  "deliveredAlerts": 104,
   "deliveredByCondition": {
-    "veryGood": 32,
-    "newWithTags": 13,
-    "newWithoutTags": 8
+    "veryGood": 68,
+    "newWithTags": 21,
+    "newWithoutTags": 15
   },
-  "duplicateSuppressed": 34,
+  "duplicateSuppressed": 70,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -67,15 +67,13 @@
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 4,
+  "detailFetches": 0,
   "rejects": {
-    "recovery-no-fresh-signal": 110,
-    "condition": 20,
-    "price": 9,
-    "size": 4,
-    "keyword": 7,
-    "clothing-variety-cap": 1,
-    "score": 1
+    "keyword": 12,
+    "recovery-no-fresh-signal": 91,
+    "price": 6,
+    "weak-margin": 3,
+    "condition": 42
   },
   "failures": {}
 }
