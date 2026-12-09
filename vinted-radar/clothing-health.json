@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-08T20:55:37.134Z",
-  "stateUpdatedAt": "2026-12-08T20:55:37.134Z",
-  "lastAttemptAt": "2026-12-08T20:55:37.134Z",
-  "lastScanAt": "2026-12-08T20:55:37.134Z",
+  "generatedAt": "2026-12-09T00:49:49.407Z",
+  "stateUpdatedAt": "2026-12-09T00:49:49.407Z",
+  "lastAttemptAt": "2026-12-09T00:49:49.407Z",
+  "lastScanAt": "2026-12-09T00:49:49.407Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Storm-FIT Puffer::nike storm fit puffer",
-    "Nike Solo Swoosh Hoodie::nike solo swoosh hoodie",
-    "Nike Miler Running Top::nike miler running top",
-    "Nike Tech Fleece Open-Hem Trousers::nike tech fleece open hem trousers",
-    "Nike ACG Lunar Lake Puffer::nike acg lunar lake",
-    "Nike Academy Tracksuit::nike academy tracksuit"
+    "Nike Dri-FIT Running Top::nike dri-fit running top",
+    "Nike Tech Fleece Shorts::nike tech fleece shorts",
+    "Nike Therma-FIT Jacket::nike therma fit jacket",
+    "Nike NOCTA Hoodie::nike nocta hoodie",
+    "Nike Stride Shorts::nike stride shorts",
+    "Nike Tech Fleece Tracksuit::nike tech fleece tracksuit"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1205,
-  "catalogItems": 673,
-  "candidateItems": 304,
-  "freshItems": 99,
-  "qualifyingAlerts": 69,
+  "catalogMarkers": 1536,
+  "catalogItems": 755,
+  "candidateItems": 418,
+  "freshItems": 238,
+  "qualifyingAlerts": 166,
   "qualifyingByCondition": {
-    "veryGood": 50,
-    "newWithoutTags": 6,
-    "newWithTags": 13
+    "veryGood": 117,
+    "newWithTags": 29,
+    "newWithoutTags": 20
   },
-  "deliveredAlerts": 69,
+  "deliveredAlerts": 166,
   "deliveredByCondition": {
-    "veryGood": 50,
-    "newWithoutTags": 6,
-    "newWithTags": 13
+    "veryGood": 117,
+    "newWithTags": 29,
+    "newWithoutTags": 20
   },
-  "duplicateSuppressed": 84,
+  "duplicateSuppressed": 68,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -67,14 +67,15 @@
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 5,
+  "detailFetches": 4,
   "rejects": {
-    "price": 7,
-    "recovery-no-fresh-signal": 121,
-    "condition": 9,
-    "weak-margin": 2,
-    "keyword": 9,
-    "size": 3
+    "price": 13,
+    "recovery-no-fresh-signal": 112,
+    "condition": 41,
+    "weak-margin": 9,
+    "clothing-variety-cap": 3,
+    "keyword": 5,
+    "size": 1
   },
   "failures": {}
 }
