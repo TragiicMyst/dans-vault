@@ -2,29 +2,77 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-09T01:50:59.707Z",
+    "startedAt": "2026-12-09T13:50:40.965Z",
     "searchGroups": [
-      "tnf-baltoro:north-face-baltoro-jacket",
-      "tnf-summit-down:north-face-summit-series-down",
-      "rab-microlight:rab-microlight-alpine",
-      "rab-neutrino:rab-neutrino-pro",
-      "rab-electron:rab-electron-pro",
-      "patagonia-down-sweater:patagonia-down-sweater-jacket",
-      "patagonia-down-sweater:patagonia-down-sweater-hoody",
-      "patagonia-fitz-roy:patagonia-fitz-roy-down"
+      "hunter:rab-puffer",
+      "hunter:rab-down-jacket",
+      "hunter:patagonia-puffer",
+      "hunter:arcteryx-jacket",
+      "hunter:arc-teryx-puffer",
+      "hunter:ralph-lauren-puffer",
+      "hunter:polo-puffer-jacket",
+      "hunter:nike-puffer-jacket"
     ],
-    "vintedItems": 150,
-    "freshItems": 1,
+    "vintedItems": 280,
+    "freshItems": 30,
     "freshByAge": 0,
-    "freshByNewId": 1,
+    "freshByNewId": 30,
     "bootstrapBlocked": 0,
-    "staleBlocked": 0,
-    "candidates": 1,
-    "alerts": 0,
+    "staleBlocked": 29,
+    "candidates": 7,
+    "alerts": 4,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-09T13:50:53.294Z",
+      "platform": "VINTED",
+      "id": "11147457538",
+      "title": "0 3 pink nike puffer jacket",
+      "url": "https://www.vinted.co.uk/items/11147457538-0-3-pink-nike-puffer-jacket",
+      "modelId": "nike-puffer",
+      "buyPrice": 10,
+      "estimatedNetProfit": 45.67,
+      "roi": 456.7,
+      "score": 87
+    },
+    {
+      "at": "2026-12-09T13:50:52.645Z",
+      "platform": "VINTED",
+      "id": "11147647636",
+      "title": "nike puffer coat beige and light brown l 147 158 cm",
+      "url": "https://www.vinted.co.uk/items/11147647636-nike-puffer-coat-beige-and-light-brown-l-147-158-cm",
+      "modelId": "nike-puffer",
+      "buyPrice": 30,
+      "estimatedNetProfit": 26.88,
+      "roi": 89.6,
+      "score": 87
+    },
+    {
+      "at": "2026-12-09T13:50:51.686Z",
+      "platform": "VINTED",
+      "id": "11150190108",
+      "title": "nike puffer coat",
+      "url": "https://www.vinted.co.uk/items/11150190108-nike-puffer-coat",
+      "modelId": "nike-puffer",
+      "buyPrice": 1,
+      "estimatedNetProfit": 44.15,
+      "roi": 4415,
+      "score": 92
+    },
+    {
+      "at": "2026-12-09T13:50:45.038Z",
+      "platform": "VINTED",
+      "id": "11148163644",
+      "title": "patagonia ms mens down sweater jacket black size medium bnwts",
+      "url": "https://www.vinted.co.uk/items/11148163644-patagonia-ms-mens-down-sweater-jacket-black-size-medium-bnwts",
+      "modelId": "patagonia-down-sweater",
+      "buyPrice": 8,
+      "estimatedNetProfit": 76.68,
+      "roi": 958.5,
+      "score": 93
+    },
     {
       "at": "2026-12-09T01:48:04.904Z",
       "platform": "VINTED",
@@ -216,54 +264,6 @@
       "estimatedNetProfit": 40.51,
       "roi": 4051,
       "score": 90
-    },
-    {
-      "at": "2026-12-08T04:34:34.643Z",
-      "platform": "VINTED",
-      "id": "11127601817",
-      "title": "ralph lauren puffer",
-      "url": "https://www.vinted.co.uk/items/11127601817-ralph-lauren-puffer",
-      "modelId": "ralph-lauren-puffer",
-      "buyPrice": 27,
-      "estimatedNetProfit": 30.04,
-      "roi": 111.26,
-      "score": 91
-    },
-    {
-      "at": "2026-12-07T15:26:59.966Z",
-      "platform": "VINTED",
-      "id": "11124526201",
-      "title": "nike puffer jacket 2 3 years",
-      "url": "https://www.vinted.co.uk/items/11124526201-nike-puffer-jacket-2-3-years",
-      "modelId": "nike-puffer",
-      "buyPrice": 26,
-      "estimatedNetProfit": 29.88,
-      "roi": 114.92,
-      "score": 86
-    },
-    {
-      "at": "2026-12-07T15:26:58.040Z",
-      "platform": "VINTED",
-      "id": "11125110260",
-      "title": "nike puffer coat",
-      "url": "https://www.vinted.co.uk/items/11125110260-nike-puffer-coat",
-      "modelId": "nike-puffer",
-      "buyPrice": 1,
-      "estimatedNetProfit": 57.8,
-      "roi": 5780,
-      "score": 92
-    },
-    {
-      "at": "2026-12-07T15:26:54.953Z",
-      "platform": "VINTED",
-      "id": "11125008893",
-      "title": "polo ralph lauren genuine xltg 16 puffa jacket",
-      "url": "https://www.vinted.co.uk/items/11125008893-polo-ralph-lauren-genuine-xltg-16-puffa-jacket",
-      "modelId": "ralph-lauren-puffer",
-      "buyPrice": 30,
-      "estimatedNetProfit": 40.89,
-      "roi": 136.3,
-      "score": 94
     }
   ]
 }
