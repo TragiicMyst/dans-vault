@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-11T01:54:08.851Z",
-  "stateUpdatedAt": "2026-12-11T01:54:08.851Z",
-  "lastAttemptAt": "2026-12-11T01:54:08.851Z",
-  "lastScanAt": "2026-12-11T01:54:08.851Z",
+  "generatedAt": "2026-12-11T09:40:12.528Z",
+  "stateUpdatedAt": "2026-12-11T09:40:12.528Z",
+  "lastAttemptAt": "2026-12-11T09:40:12.528Z",
+  "lastScanAt": "2026-12-11T09:40:12.528Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Windbreaker::nike windbreaker",
-    "Nike Anorak::nike anorak",
-    "Nike Rain Jacket::nike rain jacket",
-    "Nike Woven Jacket::nike woven jacket",
-    "Nike Bomber Jacket::nike bomber jacket",
-    "Nike Coat::nike coat"
+    "Nike Shorts::nike shorts",
+    "Nike Cargo Trousers::nike cargo trousers",
+    "Nike Track Pants::nike track pants",
+    "Nike Woven Trousers::nike woven trousers",
+    "Nike Tracksuit::nike tracksuit",
+    "Nike Vintage Clothing::vintage nike"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1344,
-  "catalogItems": 1109,
-  "candidateItems": 256,
-  "freshItems": 221,
-  "qualifyingAlerts": 123,
+  "catalogMarkers": 1341,
+  "catalogItems": 1075,
+  "candidateItems": 315,
+  "freshItems": 296,
+  "qualifyingAlerts": 116,
   "qualifyingByCondition": {
-    "newWithTags": 21,
-    "veryGood": 89,
-    "newWithoutTags": 13
+    "veryGood": 86,
+    "newWithoutTags": 12,
+    "newWithTags": 18
   },
-  "deliveredAlerts": 123,
+  "deliveredAlerts": 116,
   "deliveredByCondition": {
-    "newWithTags": 21,
-    "veryGood": 89,
-    "newWithoutTags": 13
+    "veryGood": 86,
+    "newWithoutTags": 12,
+    "newWithTags": 18
   },
-  "duplicateSuppressed": 3,
+  "duplicateSuppressed": 12,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,12 +69,12 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "price": 45,
+    "price": 75,
     "size": 5,
-    "condition": 34,
-    "recovery-no-fresh-signal": 32,
-    "keyword": 8,
-    "detail-budget-exhausted": 6
+    "keyword": 13,
+    "condition": 61,
+    "recovery-no-fresh-signal": 7,
+    "detail-budget-exhausted": 26
   },
   "failures": {}
 }
