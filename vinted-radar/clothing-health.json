@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-11T17:45:26.436Z",
-  "stateUpdatedAt": "2026-12-11T17:45:26.436Z",
-  "lastAttemptAt": "2026-12-11T17:45:26.436Z",
-  "lastScanAt": "2026-12-11T17:45:26.436Z",
+  "generatedAt": "2026-12-12T02:54:46.030Z",
+  "stateUpdatedAt": "2026-12-12T02:54:46.030Z",
+  "lastAttemptAt": "2026-12-12T02:54:46.030Z",
+  "lastScanAt": "2026-12-12T02:54:46.030Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike SB Clothing::nike sb clothing",
-    "Nike Vest::nike vest",
-    "Nike Air Max Hoodie::nike air max hoodie",
-    "Nike Zip Hoodie::nike zip hoodie",
-    "Nike Hoodie::nike hoodie",
-    "Nike Sweatshirt::nike sweatshirt"
+    "Nike Track Jacket::nike track jacket",
+    "Nike Joggers::nike joggers",
+    "Nike Trousers::nike trousers",
+    "Nike Sportswear Hoodie::nike sportswear hoodie",
+    "Nike Sportswear Jacket::nike sportswear jacket",
+    "Nike Tech Fleece Windrunner::nike tech fleece windrunner"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1343,
-  "catalogItems": 968,
-  "candidateItems": 288,
-  "freshItems": 279,
-  "qualifyingAlerts": 134,
+  "catalogMarkers": 1440,
+  "catalogItems": 1010,
+  "candidateItems": 286,
+  "freshItems": 237,
+  "qualifyingAlerts": 140,
   "qualifyingByCondition": {
-    "veryGood": 119,
-    "newWithTags": 10,
-    "newWithoutTags": 5
+    "veryGood": 120,
+    "newWithoutTags": 10,
+    "newWithTags": 10
   },
-  "deliveredAlerts": 134,
+  "deliveredAlerts": 140,
   "deliveredByCondition": {
-    "veryGood": 119,
-    "newWithTags": 10,
-    "newWithoutTags": 5
+    "veryGood": 120,
+    "newWithoutTags": 10,
+    "newWithTags": 10
   },
-  "duplicateSuppressed": 8,
+  "duplicateSuppressed": 36,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,13 +69,14 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "price": 52,
-    "condition": 61,
-    "size": 5,
-    "recovery-no-fresh-signal": 1,
-    "keyword": 12,
-    "detail-budget-exhausted": 13,
-    "weak-margin": 2
+    "price": 40,
+    "condition": 35,
+    "keyword": 14,
+    "recovery-no-fresh-signal": 13,
+    "size": 4,
+    "weak-margin": 1,
+    "detail-budget-exhausted": 2,
+    "clothing-variety-cap": 1
   },
   "failures": {}
 }
