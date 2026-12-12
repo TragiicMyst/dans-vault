@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-12T02:54:46.030Z",
-  "stateUpdatedAt": "2026-12-12T02:54:46.030Z",
-  "lastAttemptAt": "2026-12-12T02:54:46.030Z",
-  "lastScanAt": "2026-12-12T02:54:46.030Z",
+  "generatedAt": "2026-12-12T08:58:40.057Z",
+  "stateUpdatedAt": "2026-12-12T08:58:40.057Z",
+  "lastAttemptAt": "2026-12-12T08:58:40.057Z",
+  "lastScanAt": "2026-12-12T08:58:40.057Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Track Jacket::nike track jacket",
-    "Nike Joggers::nike joggers",
-    "Nike Trousers::nike trousers",
-    "Nike Sportswear Hoodie::nike sportswear hoodie",
-    "Nike Sportswear Jacket::nike sportswear jacket",
-    "Nike Tech Fleece Windrunner::nike tech fleece windrunner"
+    "Nike Puffer Jacket::nike puffer jacket",
+    "Nike NOCTA Track Jacket::nike nocta track jacket",
+    "Nike Miler Shorts::nike miler shorts",
+    "Nike Tech Fleece Full-Zip Hoodie::nike tech fleece full zip hoodie",
+    "Nike ACG Canwell Glacier Jacket::nike acg canwell glacier",
+    "Nike Strike Tracksuit::nike strike tracksuit"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1440,
-  "catalogItems": 1010,
-  "candidateItems": 286,
-  "freshItems": 237,
-  "qualifyingAlerts": 140,
+  "catalogMarkers": 1194,
+  "catalogItems": 661,
+  "candidateItems": 262,
+  "freshItems": 177,
+  "qualifyingAlerts": 109,
   "qualifyingByCondition": {
-    "veryGood": 120,
-    "newWithoutTags": 10,
-    "newWithTags": 10
+    "veryGood": 90,
+    "newWithTags": 13,
+    "newWithoutTags": 6
   },
-  "deliveredAlerts": 140,
+  "deliveredAlerts": 109,
   "deliveredByCondition": {
-    "veryGood": 120,
-    "newWithoutTags": 10,
-    "newWithTags": 10
+    "veryGood": 90,
+    "newWithTags": 13,
+    "newWithoutTags": 6
   },
-  "duplicateSuppressed": 36,
+  "duplicateSuppressed": 46,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,13 +69,13 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "price": 40,
-    "condition": 35,
-    "keyword": 14,
-    "recovery-no-fresh-signal": 13,
+    "price": 15,
+    "condition": 28,
+    "keyword": 13,
     "size": 4,
-    "weak-margin": 1,
-    "detail-budget-exhausted": 2,
+    "recovery-no-fresh-signal": 39,
+    "detail-budget-exhausted": 5,
+    "weak-margin": 2,
     "clothing-variety-cap": 1
   },
   "failures": {}
