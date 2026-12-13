@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-13T07:29:12.039Z",
-  "stateUpdatedAt": "2026-12-13T07:29:12.039Z",
-  "lastAttemptAt": "2026-12-13T07:29:12.039Z",
-  "lastScanAt": "2026-12-13T07:29:12.039Z",
+  "generatedAt": "2026-12-13T14:24:27.902Z",
+  "stateUpdatedAt": "2026-12-13T14:24:27.902Z",
+  "lastAttemptAt": "2026-12-13T14:24:27.902Z",
+  "lastScanAt": "2026-12-13T14:24:27.902Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Stride Shorts::nike stride shorts",
-    "Nike Tech Fleece Tracksuit::nike tech fleece tracksuit",
-    "Nike ACG Skull Peak Jacket::nike acg skull peak",
-    "Nike Club Fleece Pullover Hoodie::nike club fleece hoodie",
-    "Nike Unlimited Shorts::nike unlimited shorts",
-    "Nike Tech Fleece Colour-Block Windrunner::nike tech fleece colour block windrunner"
+    "Nike Windrunner Jacket::nike windrunner jacket",
+    "Nike NOCTA Tracksuit::nike nocta tracksuit",
+    "Nike Miler Challenger Running Set::nike miler challenger set",
+    "Nike Football Tech Fleece::nike football tech fleece",
+    "Nike ACG GORE-TEX Jacket::nike acg gore tex jacket",
+    "Nike Club Fleece Full-Zip Hoodie::nike club fleece full zip hoodie"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1453,
-  "catalogItems": 744,
-  "candidateItems": 321,
-  "freshItems": 211,
-  "qualifyingAlerts": 130,
+  "catalogMarkers": 1727,
+  "catalogItems": 807,
+  "candidateItems": 384,
+  "freshItems": 158,
+  "qualifyingAlerts": 102,
   "qualifyingByCondition": {
-    "veryGood": 91,
-    "newWithoutTags": 9,
-    "newWithTags": 30
+    "veryGood": 75,
+    "newWithTags": 16,
+    "newWithoutTags": 11
   },
-  "deliveredAlerts": 130,
+  "deliveredAlerts": 102,
   "deliveredByCondition": {
-    "veryGood": 91,
-    "newWithoutTags": 9,
-    "newWithTags": 30
+    "veryGood": 75,
+    "newWithTags": 16,
+    "newWithoutTags": 11
   },
-  "duplicateSuppressed": 40,
+  "duplicateSuppressed": 121,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -67,16 +67,14 @@
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 6,
+  "detailFetches": 2,
   "rejects": {
-    "price": 14,
-    "condition": 38,
-    "size": 3,
-    "recovery-no-fresh-signal": 70,
-    "weak-margin": 2,
-    "keyword": 19,
-    "clothing-variety-cap": 1,
-    "detail-budget-exhausted": 4
+    "price": 21,
+    "condition": 21,
+    "size": 2,
+    "keyword": 11,
+    "recovery-no-fresh-signal": 105,
+    "score": 1
   },
   "failures": {}
 }
