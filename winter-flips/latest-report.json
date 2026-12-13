@@ -2,29 +2,77 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-12T18:56:29.436Z",
+    "startedAt": "2026-12-13T07:52:28.390Z",
     "searchGroups": [
-      "hunter:polo-puffer-jacket",
-      "hunter:nike-puffer-jacket",
-      "hunter:berghaus-puffer",
-      "hunter:napapijri-jacket",
-      "tnf-1996-nuptse:north-face-nuptse-700",
-      "tnf-1996-nuptse:north-face-1996-nuptse",
-      "tnf-himalayan:north-face-himalayan-puffer",
-      "tnf-himalayan:north-face-hmlyn-parka"
+      "berghaus-down:berghaus-down-jacket",
+      "berghaus-down:berghaus-puffer-jacket",
+      "napapijri-skidoo:napapijri-skidoo-jacket",
+      "napapijri-skidoo:napapijri-rainforest-winter",
+      "hunter:north-face-coat",
+      "hunter:north-face-puffer",
+      "hunter:north-face-700",
+      "hunter:mens-north-face-jacket"
     ],
-    "vintedItems": 255,
-    "freshItems": 61,
+    "vintedItems": 273,
+    "freshItems": 73,
     "freshByAge": 0,
-    "freshByNewId": 61,
+    "freshByNewId": 73,
     "bootstrapBlocked": 0,
-    "staleBlocked": 1,
-    "candidates": 23,
-    "alerts": 6,
+    "staleBlocked": 10,
+    "candidates": 10,
+    "alerts": 2,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-13T07:52:31.461Z",
+      "platform": "VINTED",
+      "id": "11191449110",
+      "title": "berghaus puffer",
+      "url": "https://www.vinted.co.uk/items/11191449110-berghaus-puffer",
+      "modelId": "berghaus-down",
+      "buyPrice": 1,
+      "estimatedNetProfit": 40.51,
+      "roi": 4051,
+      "score": 90
+    },
+    {
+      "at": "2026-12-13T07:52:30.675Z",
+      "platform": "VINTED",
+      "id": "11192528549",
+      "title": "berghaus puffer coat",
+      "url": "https://www.vinted.co.uk/items/11192528549-berghaus-puffer-coat",
+      "modelId": "berghaus-down",
+      "buyPrice": 1,
+      "estimatedNetProfit": 51.31,
+      "roi": 5131,
+      "score": 90
+    },
+    {
+      "at": "2026-12-13T07:49:34.475Z",
+      "platform": "VINTED",
+      "id": "11191275672",
+      "title": "boys ralph lauren coat",
+      "url": "https://www.vinted.co.uk/items/11191275672-boys-ralph-lauren-coat",
+      "modelId": "ralph-lauren-puffer",
+      "buyPrice": 37,
+      "estimatedNetProfit": 34.62,
+      "roi": 93.57,
+      "score": 84
+    },
+    {
+      "at": "2026-12-13T07:46:33.536Z",
+      "platform": "VINTED",
+      "id": "11191161380",
+      "title": "womens rab microlight alpine jacket",
+      "url": "https://www.vinted.co.uk/items/11191161380-womens-rab-microlight-alpine-jacket",
+      "modelId": "rab-microlight",
+      "buyPrice": 3,
+      "estimatedNetProfit": 66.16,
+      "roi": 2205.33,
+      "score": 88
+    },
     {
       "at": "2026-12-12T18:56:35.836Z",
       "platform": "VINTED",
@@ -216,54 +264,6 @@
       "estimatedNetProfit": 52.2,
       "roi": 870,
       "score": 93
-    },
-    {
-      "at": "2026-12-12T03:34:57.587Z",
-      "platform": "VINTED",
-      "id": "11177525099",
-      "title": "rab microlight alpine body warmer xxl black 700 down body warmer",
-      "url": "https://www.vinted.co.uk/items/11177525099-rab-microlight-alpine-body-warmer-xxl-black-700-down-body-warmer",
-      "modelId": "rab-microlight",
-      "buyPrice": 2,
-      "estimatedNetProfit": 66.15,
-      "roi": 3307.5,
-      "score": 93
-    },
-    {
-      "at": "2026-12-12T03:32:01.650Z",
-      "platform": "VINTED",
-      "id": "11178805048",
-      "title": "berghaus puffer coat",
-      "url": "https://www.vinted.co.uk/items/11178805048-berghaus-puffer-coat",
-      "modelId": "berghaus-down",
-      "buyPrice": 6,
-      "estimatedNetProfit": 49.89,
-      "roi": 831.5,
-      "score": 90
-    },
-    {
-      "at": "2026-12-12T03:31:59.776Z",
-      "platform": "VINTED",
-      "id": "11177023985",
-      "title": "nike puffer jacket",
-      "url": "https://www.vinted.co.uk/items/11177023985-nike-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 10,
-      "estimatedNetProfit": 43.83,
-      "roi": 438.3,
-      "score": 92
-    },
-    {
-      "at": "2026-12-12T03:31:59.041Z",
-      "platform": "VINTED",
-      "id": "11179292041",
-      "title": "nike puffer jacket pen pot",
-      "url": "https://www.vinted.co.uk/items/11179292041-nike-puffer-jacket-pen-pot",
-      "modelId": "nike-puffer",
-      "buyPrice": 6,
-      "estimatedNetProfit": 49.36,
-      "roi": 822.67,
-      "score": 87
     }
   ]
 }
