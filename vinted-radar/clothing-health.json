@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-14T10:50:44.092Z",
-  "stateUpdatedAt": "2026-12-14T10:50:44.092Z",
-  "lastAttemptAt": "2026-12-14T10:50:44.092Z",
-  "lastScanAt": "2026-12-14T10:50:44.092Z",
+  "generatedAt": "2026-12-14T22:57:20.347Z",
+  "stateUpdatedAt": "2026-12-14T22:57:20.347Z",
+  "lastAttemptAt": "2026-12-14T22:57:20.347Z",
+  "lastScanAt": "2026-12-14T22:57:20.347Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike ACG Tuff Fleece::nike acg tuff fleece",
-    "Nike Solo Swoosh Crew::nike solo swoosh sweatshirt",
-    "Nike Miler Repel Jacket::nike miler repel jacket",
-    "Nike Solo Swoosh Joggers::nike solo swoosh joggers",
-    "Nike Stride Running Jacket::nike stride running jacket",
-    "Nike T-Shirt::nike t shirt"
+    "Nike Long Sleeve Top::nike long sleeve top",
+    "Nike Polo::nike polo",
+    "Nike Football Shirt::nike football shirt",
+    "Nike Training Top::nike training top",
+    "Nike Dri-FIT Top::nike dri fit top",
+    "Nike Quarter Zip::nike quarter zip"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1316,
-  "catalogItems": 751,
-  "candidateItems": 361,
-  "freshItems": 158,
-  "qualifyingAlerts": 92,
+  "catalogMarkers": 1341,
+  "catalogItems": 995,
+  "candidateItems": 317,
+  "freshItems": 293,
+  "qualifyingAlerts": 146,
   "qualifyingByCondition": {
-    "veryGood": 64,
-    "newWithoutTags": 7,
-    "newWithTags": 21
+    "veryGood": 114,
+    "newWithoutTags": 20,
+    "newWithTags": 12
   },
-  "deliveredAlerts": 92,
+  "deliveredAlerts": 146,
   "deliveredByCondition": {
-    "veryGood": 64,
-    "newWithoutTags": 7,
-    "newWithTags": 21
+    "veryGood": 114,
+    "newWithoutTags": 20,
+    "newWithTags": 12
   },
-  "duplicateSuppressed": 122,
+  "duplicateSuppressed": 21,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,14 +69,14 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "price": 29,
-    "condition": 26,
-    "size": 4,
-    "recovery-no-fresh-signal": 81,
-    "score": 1,
+    "price": 55,
+    "size": 5,
+    "keyword": 11,
+    "condition": 57,
+    "recovery-no-fresh-signal": 3,
+    "detail-budget-exhausted": 17,
     "weak-margin": 1,
-    "keyword": 2,
-    "detail-budget-exhausted": 3
+    "score": 1
   },
   "failures": {}
 }
