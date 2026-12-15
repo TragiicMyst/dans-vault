@@ -2,29 +2,77 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-14T10:52:37.849Z",
+    "startedAt": "2026-12-15T08:07:51.077Z",
     "searchGroups": [
-      "hunter:patagonia-puffer",
-      "hunter:arcteryx-jacket",
-      "hunter:arc-teryx-puffer",
-      "hunter:ralph-lauren-puffer",
-      "hunter:polo-puffer-jacket",
-      "hunter:nike-puffer-jacket",
-      "hunter:berghaus-puffer",
-      "hunter:napapijri-jacket"
+      "ralph-lauren-puffer:ralph-lauren-puffer-jacket",
+      "ralph-lauren-puffer:polo-ralph-lauren-down-jacket",
+      "nike-puffer:nike-puffer-jacket-mens",
+      "nike-puffer:nike-down-jacket",
+      "berghaus-down:berghaus-down-jacket",
+      "berghaus-down:berghaus-puffer-jacket",
+      "napapijri-skidoo:napapijri-skidoo-jacket",
+      "napapijri-skidoo:napapijri-rainforest-winter"
     ],
-    "vintedItems": 280,
-    "freshItems": 19,
+    "vintedItems": 272,
+    "freshItems": 79,
     "freshByAge": 0,
-    "freshByNewId": 19,
+    "freshByNewId": 79,
     "bootstrapBlocked": 0,
-    "staleBlocked": 4,
-    "candidates": 5,
-    "alerts": 3,
+    "staleBlocked": 1,
+    "candidates": 43,
+    "alerts": 2,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-15T08:07:55.554Z",
+      "platform": "VINTED",
+      "id": "11214555398",
+      "title": "nike puffer coat",
+      "url": "https://www.vinted.co.uk/items/11214555398-nike-puffer-coat",
+      "modelId": "nike-puffer",
+      "buyPrice": 1,
+      "estimatedNetProfit": 60.8,
+      "roi": 6080,
+      "score": 92
+    },
+    {
+      "at": "2026-12-15T08:07:52.553Z",
+      "platform": "VINTED",
+      "id": "11215386010",
+      "title": "ralph lauren coat",
+      "url": "https://www.vinted.co.uk/items/11215386010-ralph-lauren-coat",
+      "modelId": "ralph-lauren-puffer",
+      "buyPrice": 30,
+      "estimatedNetProfit": 31.83,
+      "roi": 106.1,
+      "score": 90
+    },
+    {
+      "at": "2026-12-15T08:02:01.581Z",
+      "platform": "VINTED",
+      "id": "11213972343",
+      "title": "rab womens microlight alpine jacket",
+      "url": "https://www.vinted.co.uk/items/11213972343-rab-womens-microlight-alpine-jacket",
+      "modelId": "rab-microlight",
+      "buyPrice": 21,
+      "estimatedNetProfit": 48.52,
+      "roi": 231.05,
+      "score": 100
+    },
+    {
+      "at": "2026-12-15T08:02:00.961Z",
+      "platform": "VINTED",
+      "id": "11217878404",
+      "title": "rab microlight alpine down hooded jacket",
+      "url": "https://www.vinted.co.uk/items/11217878404-rab-microlight-alpine-down-hooded-jacket",
+      "modelId": "rab-microlight",
+      "buyPrice": 10,
+      "estimatedNetProfit": 57.23,
+      "roi": 572.3,
+      "score": 93
+    },
     {
       "at": "2026-12-14T10:52:47.485Z",
       "platform": "VINTED",
@@ -216,54 +264,6 @@
       "estimatedNetProfit": 66.16,
       "roi": 2205.33,
       "score": 88
-    },
-    {
-      "at": "2026-12-12T18:56:35.836Z",
-      "platform": "VINTED",
-      "id": "11187094351",
-      "title": "kids nike puffer jacket",
-      "url": "https://www.vinted.co.uk/items/11187094351-kids-nike-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 18,
-      "estimatedNetProfit": 37.23,
-      "roi": 206.83,
-      "score": 94
-    },
-    {
-      "at": "2026-12-12T18:56:35.216Z",
-      "platform": "VINTED",
-      "id": "11187193043",
-      "title": "black nike puffer jacket",
-      "url": "https://www.vinted.co.uk/items/11187193043-black-nike-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 3,
-      "estimatedNetProfit": 55.36,
-      "roi": 1845.33,
-      "score": 92
-    },
-    {
-      "at": "2026-12-12T18:56:34.459Z",
-      "platform": "VINTED",
-      "id": "11187510757",
-      "title": "bnwt boys xl nike puffer",
-      "url": "https://www.vinted.co.uk/items/11187510757-bnwt-boys-xl-nike-puffer",
-      "modelId": "nike-puffer",
-      "buyPrice": 5,
-      "estimatedNetProfit": 55.76,
-      "roi": 1115.2,
-      "score": 92
-    },
-    {
-      "at": "2026-12-12T18:56:33.768Z",
-      "platform": "VINTED",
-      "id": "11188281048",
-      "title": "kids nike puffer coat",
-      "url": "https://www.vinted.co.uk/items/11188281048-kids-nike-puffer-coat",
-      "modelId": "nike-puffer",
-      "buyPrice": 2,
-      "estimatedNetProfit": 51.8,
-      "roi": 2590,
-      "score": 87
     }
   ]
 }
