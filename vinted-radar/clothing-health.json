@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-16T03:55:11.684Z",
-  "stateUpdatedAt": "2026-12-16T03:55:11.684Z",
-  "lastAttemptAt": "2026-12-16T03:55:11.684Z",
-  "lastScanAt": "2026-12-16T03:55:11.684Z",
+  "generatedAt": "2026-12-16T07:48:07.811Z",
+  "stateUpdatedAt": "2026-12-16T07:48:07.811Z",
+  "lastAttemptAt": "2026-12-16T07:48:07.811Z",
+  "lastScanAt": "2026-12-16T07:48:07.811Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Tracksuit::nike tracksuit",
-    "Nike Vintage Clothing::vintage nike",
-    "Nike SB Clothing::nike sb clothing",
-    "Nike Vest::nike vest",
-    "Nike Air Max Hoodie::nike air max hoodie",
-    "Nike Zip Hoodie::nike zip hoodie"
+    "Nike Hoodie::nike hoodie",
+    "Nike Sweatshirt::nike sweatshirt",
+    "Nike Track Jacket::nike track jacket",
+    "Nike Joggers::nike joggers",
+    "Nike Trousers::nike trousers",
+    "Nike Sportswear Hoodie::nike sportswear hoodie"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1343,
-  "catalogItems": 946,
-  "candidateItems": 314,
-  "freshItems": 308,
-  "qualifyingAlerts": 125,
+  "catalogMarkers": 1344,
+  "catalogItems": 1069,
+  "candidateItems": 223,
+  "freshItems": 203,
+  "qualifyingAlerts": 102,
   "qualifyingByCondition": {
-    "veryGood": 102,
-    "newWithoutTags": 8,
-    "newWithTags": 15
+    "newWithoutTags": 6,
+    "veryGood": 86,
+    "newWithTags": 10
   },
-  "deliveredAlerts": 125,
+  "deliveredAlerts": 102,
   "deliveredByCondition": {
-    "veryGood": 102,
-    "newWithoutTags": 8,
-    "newWithTags": 15
+    "newWithoutTags": 6,
+    "veryGood": 86,
+    "newWithTags": 10
   },
-  "duplicateSuppressed": 3,
+  "duplicateSuppressed": 11,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -67,15 +67,14 @@
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 6,
+  "detailFetches": 5,
   "rejects": {
-    "size": 4,
-    "condition": 76,
-    "price": 63,
-    "keyword": 25,
-    "detail-budget-exhausted": 13,
-    "recovery-no-fresh-signal": 3,
-    "weak-margin": 2
+    "price": 37,
+    "condition": 54,
+    "recovery-no-fresh-signal": 9,
+    "keyword": 7,
+    "size": 2,
+    "weak-margin": 1
   },
   "failures": {}
 }
