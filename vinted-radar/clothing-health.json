@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-17T16:06:43.441Z",
-  "stateUpdatedAt": "2026-12-17T16:06:43.441Z",
-  "lastAttemptAt": "2026-12-17T16:06:43.441Z",
-  "lastScanAt": "2026-12-17T16:06:43.441Z",
+  "generatedAt": "2026-12-17T18:43:06.591Z",
+  "stateUpdatedAt": "2026-12-17T18:43:06.591Z",
+  "lastAttemptAt": "2026-12-17T18:43:06.591Z",
+  "lastScanAt": "2026-12-17T18:43:06.591Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Stride Running Jacket::nike stride running jacket",
-    "Nike T-Shirt::nike t shirt",
-    "Nike Long Sleeve Top::nike long sleeve top",
-    "Nike Polo::nike polo",
-    "Nike Football Shirt::nike football shirt",
-    "Nike Training Top::nike training top"
+    "Nike Dri-FIT Top::nike dri fit top",
+    "Nike Quarter Zip::nike quarter zip",
+    "Nike Fleece::nike fleece",
+    "Nike Gilet::nike gilet",
+    "Nike Windbreaker::nike windbreaker",
+    "Nike Anorak::nike anorak"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1344,
-  "catalogItems": 1014,
-  "candidateItems": 342,
+  "catalogMarkers": 1343,
+  "catalogItems": 1021,
+  "candidateItems": 302,
   "freshItems": 287,
-  "qualifyingAlerts": 149,
+  "qualifyingAlerts": 147,
   "qualifyingByCondition": {
-    "veryGood": 122,
-    "newWithoutTags": 12,
-    "newWithTags": 15
+    "veryGood": 118,
+    "newWithoutTags": 18,
+    "newWithTags": 11
   },
-  "deliveredAlerts": 149,
+  "deliveredAlerts": 147,
   "deliveredByCondition": {
-    "veryGood": 122,
-    "newWithoutTags": 12,
-    "newWithTags": 15
+    "veryGood": 118,
+    "newWithoutTags": 18,
+    "newWithTags": 11
   },
-  "duplicateSuppressed": 39,
+  "duplicateSuppressed": 5,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,13 +69,12 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "condition": 58,
-    "price": 51,
-    "keyword": 15,
-    "size": 6,
-    "recovery-no-fresh-signal": 16,
-    "weak-margin": 2,
-    "detail-budget-exhausted": 6
+    "price": 64,
+    "condition": 54,
+    "size": 5,
+    "keyword": 12,
+    "recovery-no-fresh-signal": 10,
+    "detail-budget-exhausted": 5
   },
   "failures": {}
 }
