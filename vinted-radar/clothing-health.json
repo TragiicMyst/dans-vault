@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-17T18:43:06.591Z",
-  "stateUpdatedAt": "2026-12-17T18:43:06.591Z",
-  "lastAttemptAt": "2026-12-17T18:43:06.591Z",
-  "lastScanAt": "2026-12-17T18:43:06.591Z",
+  "generatedAt": "2026-12-17T20:38:38.409Z",
+  "stateUpdatedAt": "2026-12-17T20:38:38.409Z",
+  "lastAttemptAt": "2026-12-17T20:38:38.409Z",
+  "lastScanAt": "2026-12-17T20:38:38.409Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Dri-FIT Top::nike dri fit top",
-    "Nike Quarter Zip::nike quarter zip",
-    "Nike Fleece::nike fleece",
-    "Nike Gilet::nike gilet",
-    "Nike Windbreaker::nike windbreaker",
-    "Nike Anorak::nike anorak"
+    "Nike Rain Jacket::nike rain jacket",
+    "Nike Woven Jacket::nike woven jacket",
+    "Nike Bomber Jacket::nike bomber jacket",
+    "Nike Coat::nike coat",
+    "Nike Shorts::nike shorts",
+    "Nike Cargo Trousers::nike cargo trousers"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
   "catalogMarkers": 1343,
-  "catalogItems": 1021,
-  "candidateItems": 302,
-  "freshItems": 287,
-  "qualifyingAlerts": 147,
+  "catalogItems": 1101,
+  "candidateItems": 289,
+  "freshItems": 268,
+  "qualifyingAlerts": 122,
   "qualifyingByCondition": {
-    "veryGood": 118,
-    "newWithoutTags": 18,
-    "newWithTags": 11
+    "veryGood": 103,
+    "newWithoutTags": 13,
+    "newWithTags": 6
   },
-  "deliveredAlerts": 147,
+  "deliveredAlerts": 122,
   "deliveredByCondition": {
-    "veryGood": 118,
-    "newWithoutTags": 18,
-    "newWithTags": 11
+    "veryGood": 103,
+    "newWithoutTags": 13,
+    "newWithTags": 6
   },
-  "duplicateSuppressed": 5,
+  "duplicateSuppressed": 14,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,12 +69,12 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "price": 64,
-    "condition": 54,
+    "condition": 52,
+    "price": 70,
     "size": 5,
-    "keyword": 12,
-    "recovery-no-fresh-signal": 10,
-    "detail-budget-exhausted": 5
+    "keyword": 11,
+    "recovery-no-fresh-signal": 7,
+    "detail-budget-exhausted": 8
   },
   "failures": {}
 }
