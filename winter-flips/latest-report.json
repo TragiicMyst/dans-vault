@@ -2,29 +2,41 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-16T22:31:03.083Z",
+    "startedAt": "2026-12-17T02:48:52.423Z",
     "searchGroups": [
-      "arcteryx-cerium:arcteryx-cerium-jacket",
-      "arcteryx-cerium:arc-teryx-cerium",
-      "arcteryx-thorium:arcteryx-thorium-jacket",
-      "arcteryx-thorium:arc-teryx-thorium",
-      "ralph-lauren-puffer:ralph-lauren-puffer-jacket",
-      "ralph-lauren-puffer:polo-ralph-lauren-down-jacket",
-      "nike-puffer:nike-puffer-jacket-mens",
-      "nike-puffer:nike-down-jacket"
+      "hunter:berghaus-puffer",
+      "hunter:napapijri-jacket",
+      "tnf-1996-nuptse:north-face-nuptse-700",
+      "tnf-1996-nuptse:north-face-1996-nuptse",
+      "tnf-himalayan:north-face-himalayan-puffer",
+      "tnf-himalayan:north-face-hmlyn-parka",
+      "tnf-baltoro:north-face-baltoro-jacket",
+      "tnf-summit-down:north-face-summit-series-down"
     ],
-    "vintedItems": 211,
-    "freshItems": 24,
+    "vintedItems": 234,
+    "freshItems": 1,
     "freshByAge": 0,
-    "freshByNewId": 24,
+    "freshByNewId": 1,
     "bootstrapBlocked": 0,
-    "staleBlocked": 1,
-    "candidates": 21,
+    "staleBlocked": 0,
+    "candidates": 0,
     "alerts": 0,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-17T02:45:53.858Z",
+      "platform": "VINTED",
+      "id": "11241243308",
+      "title": "rab microlight down jacket size l",
+      "url": "https://www.vinted.co.uk/items/11241243308-rab-microlight-down-jacket-size-l",
+      "modelId": "rab-microlight",
+      "buyPrice": 29,
+      "estimatedNetProfit": 44.9,
+      "roi": 154.83,
+      "score": 96
+    },
     {
       "at": "2026-12-16T22:28:07.803Z",
       "platform": "VINTED",
@@ -252,18 +264,6 @@
       "estimatedNetProfit": 58.92,
       "roi": 2946,
       "score": 92
-    },
-    {
-      "at": "2026-12-16T03:41:54.109Z",
-      "platform": "VINTED",
-      "id": "11219713995",
-      "title": "nike puffer jacket",
-      "url": "https://www.vinted.co.uk/items/11219713995-nike-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 22.8,
-      "estimatedNetProfit": 30.56,
-      "roi": 134.04,
-      "score": 93
     }
   ]
 }
