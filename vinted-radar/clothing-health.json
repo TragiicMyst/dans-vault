@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-17T00:34:45.371Z",
-  "stateUpdatedAt": "2026-12-17T00:34:45.371Z",
-  "lastAttemptAt": "2026-12-17T00:34:45.371Z",
-  "lastScanAt": "2026-12-17T00:34:45.371Z",
+  "generatedAt": "2026-12-17T02:53:08.219Z",
+  "stateUpdatedAt": "2026-12-17T02:53:08.219Z",
+  "lastAttemptAt": "2026-12-17T02:53:08.219Z",
+  "lastScanAt": "2026-12-17T02:53:08.219Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Therma-FIT Jacket::nike therma fit jacket",
-    "Nike NOCTA Hoodie::nike nocta hoodie",
-    "Nike Stride Shorts::nike stride shorts",
-    "Nike Tech Fleece Tracksuit::nike tech fleece tracksuit",
-    "Nike ACG Skull Peak Jacket::nike acg skull peak",
-    "Nike Club Fleece Pullover Hoodie::nike club fleece hoodie"
+    "Nike Unlimited Shorts::nike unlimited shorts",
+    "Nike Tech Fleece Colour-Block Windrunner::nike tech fleece colour block windrunner",
+    "Nike Windrunner Jacket::nike windrunner jacket",
+    "Nike NOCTA Tracksuit::nike nocta tracksuit",
+    "Nike Miler Challenger Running Set::nike miler challenger set",
+    "Nike Football Tech Fleece::nike football tech fleece"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1371,
-  "catalogItems": 684,
-  "candidateItems": 374,
-  "freshItems": 275,
-  "qualifyingAlerts": 175,
+  "catalogMarkers": 1616,
+  "catalogItems": 797,
+  "candidateItems": 336,
+  "freshItems": 146,
+  "qualifyingAlerts": 80,
   "qualifyingByCondition": {
-    "veryGood": 114,
-    "newWithTags": 40,
-    "newWithoutTags": 21
+    "veryGood": 72,
+    "newWithTags": 6,
+    "newWithoutTags": 2
   },
-  "deliveredAlerts": 175,
+  "deliveredAlerts": 80,
   "deliveredByCondition": {
-    "veryGood": 114,
-    "newWithTags": 40,
-    "newWithoutTags": 21
+    "veryGood": 72,
+    "newWithTags": 6,
+    "newWithoutTags": 2
   },
-  "duplicateSuppressed": 65,
+  "duplicateSuppressed": 93,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,15 +69,13 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "condition": 41,
-    "price": 27,
-    "keyword": 16,
-    "size": 4,
-    "recovery-no-fresh-signal": 34,
-    "score": 2,
-    "weak-margin": 1,
-    "clothing-variety-cap": 4,
-    "detail-budget-exhausted": 5
+    "price": 32,
+    "condition": 22,
+    "size": 5,
+    "keyword": 3,
+    "recovery-no-fresh-signal": 97,
+    "detail-budget-exhausted": 3,
+    "score": 1
   },
   "failures": {}
 }
