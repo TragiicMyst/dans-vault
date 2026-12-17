@@ -2,29 +2,53 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-17T15:37:31.459Z",
+    "startedAt": "2026-12-17T20:01:00.922Z",
     "searchGroups": [
-      "rab-electron:rab-electron-pro",
-      "patagonia-down-sweater:patagonia-down-sweater-jacket",
-      "patagonia-down-sweater:patagonia-down-sweater-hoody",
-      "patagonia-fitz-roy:patagonia-fitz-roy-down",
-      "arcteryx-cerium:arcteryx-cerium-jacket",
-      "arcteryx-cerium:arc-teryx-cerium",
-      "arcteryx-thorium:arcteryx-thorium-jacket",
-      "arcteryx-thorium:arc-teryx-thorium"
+      "hunter:arc-teryx-puffer",
+      "hunter:ralph-lauren-puffer",
+      "hunter:polo-puffer-jacket",
+      "hunter:nike-puffer-jacket",
+      "hunter:berghaus-puffer",
+      "hunter:napapijri-jacket",
+      "tnf-1996-nuptse:north-face-nuptse-700",
+      "tnf-1996-nuptse:north-face-1996-nuptse"
     ],
-    "vintedItems": 124,
-    "freshItems": 2,
+    "vintedItems": 280,
+    "freshItems": 21,
     "freshByAge": 0,
-    "freshByNewId": 2,
+    "freshByNewId": 21,
     "bootstrapBlocked": 0,
-    "staleBlocked": 0,
-    "candidates": 2,
-    "alerts": 0,
+    "staleBlocked": 2,
+    "candidates": 6,
+    "alerts": 2,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-17T20:01:07.713Z",
+      "platform": "VINTED",
+      "id": "11248013369",
+      "title": "womens therma fit nike puffer jacket",
+      "url": "https://www.vinted.co.uk/items/11248013369-womens-therma-fit-nike-puffer-jacket",
+      "modelId": "nike-puffer",
+      "buyPrice": 4,
+      "estimatedNetProfit": 41.53,
+      "roi": 1038.25,
+      "score": 92
+    },
+    {
+      "at": "2026-12-17T20:01:06.021Z",
+      "platform": "VINTED",
+      "id": "11248675193",
+      "title": "reversible nike puffer",
+      "url": "https://www.vinted.co.uk/items/11248675193-reversible-nike-puffer",
+      "modelId": "nike-puffer",
+      "buyPrice": 14,
+      "estimatedNetProfit": 39.14,
+      "roi": 279.57,
+      "score": 86
+    },
     {
       "at": "2026-12-17T15:31:42.572Z",
       "platform": "VINTED",
@@ -240,30 +264,6 @@
       "estimatedNetProfit": 51.31,
       "roi": 5131,
       "score": 92
-    },
-    {
-      "at": "2026-12-16T14:51:41.253Z",
-      "platform": "VINTED",
-      "id": "11234603091",
-      "title": "ralph lauren puffer coat",
-      "url": "https://www.vinted.co.uk/items/11234603091-ralph-lauren-puffer-coat",
-      "modelId": "ralph-lauren-puffer",
-      "buyPrice": 27,
-      "estimatedNetProfit": 38.65,
-      "roi": 143.15,
-      "score": 94
-    },
-    {
-      "at": "2026-12-16T14:51:40.426Z",
-      "platform": "VINTED",
-      "id": "11235776236",
-      "title": "ralph lauren down puffer coat size m new",
-      "url": "https://www.vinted.co.uk/items/11235776236-ralph-lauren-down-puffer-coat-size-m-new",
-      "modelId": "ralph-lauren-puffer",
-      "buyPrice": 44,
-      "estimatedNetProfit": 32.19,
-      "roi": 73.16,
-      "score": 81
     }
   ]
 }
