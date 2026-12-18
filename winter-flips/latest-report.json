@@ -2,29 +2,53 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-18T08:52:12.146Z",
+    "startedAt": "2026-12-18T15:31:40.053Z",
     "searchGroups": [
-      "hunter:rab-puffer",
-      "hunter:rab-down-jacket",
-      "hunter:patagonia-puffer",
-      "hunter:arcteryx-jacket",
-      "hunter:arc-teryx-puffer",
-      "hunter:ralph-lauren-puffer",
-      "hunter:polo-puffer-jacket",
-      "hunter:nike-puffer-jacket"
+      "arcteryx-thorium:arcteryx-thorium-jacket",
+      "arcteryx-thorium:arc-teryx-thorium",
+      "ralph-lauren-puffer:ralph-lauren-puffer-jacket",
+      "ralph-lauren-puffer:polo-ralph-lauren-down-jacket",
+      "nike-puffer:nike-puffer-jacket-mens",
+      "nike-puffer:nike-down-jacket",
+      "berghaus-down:berghaus-down-jacket",
+      "berghaus-down:berghaus-puffer-jacket"
     ],
-    "vintedItems": 280,
-    "freshItems": 5,
+    "vintedItems": 230,
+    "freshItems": 31,
     "freshByAge": 0,
-    "freshByNewId": 5,
+    "freshByNewId": 31,
     "bootstrapBlocked": 0,
-    "staleBlocked": 1,
-    "candidates": 1,
-    "alerts": 0,
+    "staleBlocked": 2,
+    "candidates": 23,
+    "alerts": 2,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-18T15:31:48.136Z",
+      "platform": "VINTED",
+      "id": "11254232531",
+      "title": "nike puffer jacket",
+      "url": "https://www.vinted.co.uk/items/11254232531-nike-puffer-jacket",
+      "modelId": "nike-puffer",
+      "buyPrice": 2,
+      "estimatedNetProfit": 52.5,
+      "roi": 2625,
+      "score": 92
+    },
+    {
+      "at": "2026-12-18T15:31:45.196Z",
+      "platform": "VINTED",
+      "id": "11254916656",
+      "title": "polo ralph lauren puffer jackets coat",
+      "url": "https://www.vinted.co.uk/items/11254916656-polo-ralph-lauren-puffer-jackets-coat",
+      "modelId": "ralph-lauren-puffer",
+      "buyPrice": 29,
+      "estimatedNetProfit": 34.24,
+      "roi": 118.07,
+      "score": 91
+    },
     {
       "at": "2026-12-18T08:49:17.847Z",
       "platform": "VINTED",
@@ -239,30 +263,6 @@
       "buyPrice": 2,
       "estimatedNetProfit": 44.47,
       "roi": 2223.5,
-      "score": 92
-    },
-    {
-      "at": "2026-12-16T14:54:34.630Z",
-      "platform": "VINTED",
-      "id": "11223944393",
-      "title": "vintage nike puffer windbreaker coat",
-      "url": "https://www.vinted.co.uk/items/11223944393-vintage-nike-puffer-windbreaker-coat",
-      "modelId": "nike-puffer",
-      "buyPrice": 28,
-      "estimatedNetProfit": 24.37,
-      "roi": 87.04,
-      "score": 87
-    },
-    {
-      "at": "2026-12-16T14:54:33.925Z",
-      "platform": "VINTED",
-      "id": "11225434775",
-      "title": "mens nike puffer jacket",
-      "url": "https://www.vinted.co.uk/items/11225434775-mens-nike-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 2,
-      "estimatedNetProfit": 58.92,
-      "roi": 2946,
       "score": 92
     }
   ]
