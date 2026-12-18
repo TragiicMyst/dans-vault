@@ -2,29 +2,41 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-18T02:43:53.971Z",
+    "startedAt": "2026-12-18T08:52:12.146Z",
     "searchGroups": [
-      "tnf-baltoro:north-face-baltoro-jacket",
-      "tnf-summit-down:north-face-summit-series-down",
-      "rab-microlight:rab-microlight-alpine",
-      "rab-neutrino:rab-neutrino-pro",
-      "rab-electron:rab-electron-pro",
-      "patagonia-down-sweater:patagonia-down-sweater-jacket",
-      "patagonia-down-sweater:patagonia-down-sweater-hoody",
-      "patagonia-fitz-roy:patagonia-fitz-roy-down"
+      "hunter:rab-puffer",
+      "hunter:rab-down-jacket",
+      "hunter:patagonia-puffer",
+      "hunter:arcteryx-jacket",
+      "hunter:arc-teryx-puffer",
+      "hunter:ralph-lauren-puffer",
+      "hunter:polo-puffer-jacket",
+      "hunter:nike-puffer-jacket"
     ],
-    "vintedItems": 122,
-    "freshItems": 0,
+    "vintedItems": 280,
+    "freshItems": 5,
     "freshByAge": 0,
-    "freshByNewId": 0,
+    "freshByNewId": 5,
     "bootstrapBlocked": 0,
-    "staleBlocked": 0,
-    "candidates": 0,
+    "staleBlocked": 1,
+    "candidates": 1,
     "alerts": 0,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-18T08:49:17.847Z",
+      "platform": "VINTED",
+      "id": "11253672675",
+      "title": "napapijri rainforest winter 3",
+      "url": "https://www.vinted.co.uk/items/11253672675-napapijri-rainforest-winter-3",
+      "modelId": "napapijri-skidoo",
+      "buyPrice": 1,
+      "estimatedNetProfit": 69.62,
+      "roi": 6962,
+      "score": 91
+    },
     {
       "at": "2026-12-17T20:01:07.713Z",
       "platform": "VINTED",
@@ -251,18 +263,6 @@
       "buyPrice": 2,
       "estimatedNetProfit": 58.92,
       "roi": 2946,
-      "score": 92
-    },
-    {
-      "at": "2026-12-16T14:54:32.846Z",
-      "platform": "VINTED",
-      "id": "11235175012",
-      "title": "nike puffer coat m green",
-      "url": "https://www.vinted.co.uk/items/11235175012-nike-puffer-coat-m-green",
-      "modelId": "nike-puffer",
-      "buyPrice": 1,
-      "estimatedNetProfit": 51.31,
-      "roi": 5131,
       "score": 92
     }
   ]
