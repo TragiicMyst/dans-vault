@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-17T23:56:39.281Z",
-  "stateUpdatedAt": "2026-12-17T23:56:39.281Z",
-  "lastAttemptAt": "2026-12-17T23:56:39.281Z",
-  "lastScanAt": "2026-12-17T23:56:39.281Z",
+  "generatedAt": "2026-12-18T01:45:04.867Z",
+  "stateUpdatedAt": "2026-12-18T01:45:04.867Z",
+  "lastAttemptAt": "2026-12-18T01:45:04.867Z",
+  "lastScanAt": "2026-12-18T01:45:04.867Z",
   "cooldownUntil": null,
   "healthyScan": true,
   "healthReason": "all-selected-searches-completed",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Air Max Hoodie::nike air max hoodie",
-    "Nike Zip Hoodie::nike zip hoodie",
-    "Nike Hoodie::nike hoodie",
-    "Nike Sweatshirt::nike sweatshirt",
-    "Nike Track Jacket::nike track jacket",
-    "Nike Joggers::nike joggers"
+    "Nike Trousers::nike trousers",
+    "Nike Sportswear Hoodie::nike sportswear hoodie",
+    "Nike Sportswear Jacket::nike sportswear jacket",
+    "Nike Tech Fleece Windrunner::nike tech fleece windrunner",
+    "Nike Puffer Jacket::nike puffer jacket",
+    "Nike NOCTA Track Jacket::nike nocta track jacket"
   ],
   "successfulSearches": 7,
   "failedSearches": 0,
-  "catalogMarkers": 1344,
-  "catalogItems": 1005,
-  "candidateItems": 293,
-  "freshItems": 264,
-  "qualifyingAlerts": 129,
+  "catalogMarkers": 1369,
+  "catalogItems": 914,
+  "candidateItems": 249,
+  "freshItems": 146,
+  "qualifyingAlerts": 73,
   "qualifyingByCondition": {
-    "newWithoutTags": 10,
-    "veryGood": 114,
-    "newWithTags": 5
+    "veryGood": 57,
+    "newWithoutTags": 7,
+    "newWithTags": 9
   },
-  "deliveredAlerts": 129,
+  "deliveredAlerts": 73,
   "deliveredByCondition": {
-    "newWithoutTags": 10,
-    "veryGood": 114,
-    "newWithTags": 5
+    "veryGood": 57,
+    "newWithoutTags": 7,
+    "newWithTags": 9
   },
-  "duplicateSuppressed": 18,
+  "duplicateSuppressed": 49,
   "discordFailures": 0,
   "discordRoutes": [
     {
@@ -69,13 +69,11 @@
   "pendingDeliveries": 0,
   "detailFetches": 6,
   "rejects": {
-    "price": 49,
-    "condition": 43,
-    "keyword": 22,
-    "size": 6,
-    "recovery-no-fresh-signal": 11,
-    "detail-budget-exhausted": 14,
-    "weak-margin": 1
+    "condition": 28,
+    "price": 31,
+    "keyword": 9,
+    "size": 5,
+    "recovery-no-fresh-signal": 54
   },
   "failures": {}
 }
