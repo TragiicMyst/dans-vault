@@ -2,16 +2,16 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-20T00:07:51.389Z",
+    "startedAt": "2026-12-20T04:50:26.417Z",
     "searchGroups": [
-      "hunter:patagonia-puffer",
-      "hunter:arcteryx-jacket",
-      "hunter:arc-teryx-puffer",
-      "hunter:ralph-lauren-puffer",
-      "hunter:polo-puffer-jacket",
-      "hunter:nike-puffer-jacket",
-      "hunter:berghaus-puffer",
-      "hunter:napapijri-jacket"
+      "ralph-lauren-puffer:ralph-lauren-puffer-jacket",
+      "ralph-lauren-puffer:polo-ralph-lauren-down-jacket",
+      "nike-puffer:nike-puffer-jacket-mens",
+      "nike-puffer:nike-down-jacket",
+      "berghaus-down:berghaus-down-jacket",
+      "berghaus-down:berghaus-puffer-jacket",
+      "napapijri-skidoo:napapijri-skidoo-jacket",
+      "napapijri-skidoo:napapijri-rainforest-winter"
     ],
     "vintedItems": 0,
     "freshItems": 0,
@@ -23,14 +23,14 @@
     "alerts": 0,
     "supplyVacuumAlerts": 0,
     "failures": [
-      "Vinted patagonia puffer: Vinted HTTP 403",
-      "Vinted arcteryx jacket: Vinted HTTP 403",
-      "Vinted arc teryx puffer: Vinted HTTP 403",
-      "Vinted ralph lauren puffer: Vinted HTTP 403",
-      "Vinted polo puffer jacket: Vinted HTTP 403",
-      "Vinted nike puffer jacket: Vinted HTTP 403",
-      "Vinted berghaus puffer: Vinted HTTP 403",
-      "Vinted napapijri jacket: Vinted HTTP 403"
+      "Vinted ralph lauren puffer jacket: Vinted HTTP 403",
+      "Vinted polo ralph lauren down jacket: Vinted HTTP 403",
+      "Vinted nike puffer jacket mens: Vinted HTTP 403",
+      "Vinted nike down jacket: Vinted HTTP 403",
+      "Vinted berghaus down jacket: Vinted HTTP 403",
+      "Vinted berghaus puffer jacket: Vinted HTTP 403",
+      "Vinted napapijri skidoo jacket: Vinted HTTP 403",
+      "Vinted napapijri rainforest winter: Vinted HTTP 403"
     ]
   },
   "topRecent": [
