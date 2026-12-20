@@ -2194255,7 +2194255,7 @@
   "sellers": {},
   "images": {},
   "cursor": 4,
-  "updatedAt": "2026-12-20T02:18:47.455Z",
+  "updatedAt": "2026-12-20T07:01:17.101Z",
   "lastRotation": {
     "bot": "clothing",
     "selected": [
@@ -2194696,12 +2194696,12 @@
       }
     },
     "lastScanAt": "2026-12-19T07:02:53.370Z",
-    "lastAttemptAt": "2026-12-20T02:18:47.455Z"
+    "lastAttemptAt": "2026-12-20T07:01:17.101Z"
   },
   "diagnostics": {
     "bot": "clothing",
     "radarVersion": 6,
-    "lastRunAt": "2026-12-20T02:18:47.455Z",
+    "lastRunAt": "2026-12-20T07:01:17.101Z",
     "recoveryMode": true,
     "filterProfile": {
       "freshnessMinutes": 15,
@@ -2194739,7 +2194739,7 @@
     "pendingDeliveries": 0,
     "rejects": {},
     "failures": {
-      "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 44s"
+      "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 43s"
     },
     "healthyScan": false,
     "healthReason": "vinted-block-or-challenge"
@@ -2253821,5 +2253821,5 @@
     "11247074451": "2026-12-19T07:07:32.460Z",
     "11243802545": "2026-12-19T07:07:34.051Z"
   },
-  "cooldownUntil": "2026-12-20T02:20:04.162Z"
+  "cooldownUntil": "2026-12-20T07:02:34.250Z"
 }
