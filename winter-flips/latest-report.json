@@ -2,29 +2,74 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-21T23:52:14.605Z",
+    "startedAt": "2026-12-22T04:30:30.858Z",
     "searchGroups": [
-      "nike-puffer:nike-puffer-jacket-mens",
-      "nike-puffer:nike-down-jacket",
-      "berghaus-down:berghaus-down-jacket",
-      "berghaus-down:berghaus-puffer-jacket",
-      "napapijri-skidoo:napapijri-skidoo-jacket",
-      "napapijri-skidoo:napapijri-rainforest-winter",
-      "hunter:north-face-coat",
-      "hunter:north-face-puffer"
+      "tnf-baltoro:north-face-baltoro-jacket",
+      "tnf-summit-down:north-face-summit-series-down",
+      "rab-microlight:rab-microlight-alpine",
+      "rab-neutrino:rab-neutrino-pro",
+      "rab-electron:rab-electron-pro",
+      "patagonia-down-sweater:patagonia-down-sweater-jacket",
+      "patagonia-down-sweater:patagonia-down-sweater-hoody",
+      "patagonia-fitz-roy:patagonia-fitz-roy-down"
     ],
-    "vintedItems": 271,
-    "freshItems": 70,
+    "vintedItems": 0,
+    "freshItems": 0,
     "freshByAge": 0,
-    "freshByNewId": 70,
+    "freshByNewId": 0,
     "bootstrapBlocked": 0,
-    "staleBlocked": 2,
-    "candidates": 10,
-    "alerts": 5,
+    "staleBlocked": 0,
+    "candidates": 0,
+    "alerts": 0,
     "supplyVacuumAlerts": 0,
-    "failures": []
+    "failures": [
+      "Vinted north face baltoro jacket: Vinted HTTP 403",
+      "Vinted north face summit series down: Vinted HTTP 403",
+      "Vinted rab microlight alpine: Vinted HTTP 403",
+      "Vinted rab neutrino pro: Vinted HTTP 403",
+      "Vinted rab electron pro: Vinted HTTP 403",
+      "Vinted patagonia down sweater jacket: Vinted HTTP 403",
+      "Vinted patagonia down sweater hoody: Vinted HTTP 403",
+      "Vinted patagonia fitz roy down: Vinted HTTP 403"
+    ]
   },
   "topRecent": [
+    {
+      "at": "2026-12-22T04:27:32.883Z",
+      "platform": "VINTED",
+      "id": "11288986495",
+      "title": "nike puffer jacket ladies brand new",
+      "url": "https://www.vinted.co.uk/items/11288986495-nike-puffer-jacket-ladies-brand-new",
+      "modelId": "nike-puffer",
+      "buyPrice": 1,
+      "estimatedNetProfit": 59.98,
+      "roi": 5998,
+      "score": 92
+    },
+    {
+      "at": "2026-12-22T04:24:34.999Z",
+      "platform": "VINTED",
+      "id": "11289948171",
+      "title": "rab microlight long sleeve down jacket",
+      "url": "https://www.vinted.co.uk/items/11289948171-rab-microlight-long-sleeve-down-jacket",
+      "modelId": "rab-microlight",
+      "buyPrice": 1,
+      "estimatedNetProfit": 57.47,
+      "roi": 5747,
+      "score": 93
+    },
+    {
+      "at": "2026-12-22T04:24:34.501Z",
+      "platform": "VINTED",
+      "id": "11289975346",
+      "title": "rab sleeveless microlight vest jacket",
+      "url": "https://www.vinted.co.uk/items/11289975346-rab-sleeveless-microlight-vest-jacket",
+      "modelId": "rab-microlight",
+      "buyPrice": 13,
+      "estimatedNetProfit": 44.81,
+      "roi": 344.69,
+      "score": 93
+    },
     {
       "at": "2026-12-21T23:52:18.551Z",
       "platform": "VINTED",
@@ -228,42 +273,6 @@
       "estimatedNetProfit": 40.56,
       "roi": 135.2,
       "score": 87
-    },
-    {
-      "at": "2026-12-19T21:48:22.069Z",
-      "platform": "VINTED",
-      "id": "11263588580",
-      "title": "new rab womens microlight alpine blue jacket size 16 xl",
-      "url": "https://www.vinted.co.uk/items/11263588580-new-rab-womens-microlight-alpine-blue-jacket-size-16-xl",
-      "modelId": "rab-microlight",
-      "buyPrice": 2,
-      "estimatedNetProfit": 71.77,
-      "roi": 3588.5,
-      "score": 93
-    },
-    {
-      "at": "2026-12-18T23:31:37.746Z",
-      "platform": "VINTED",
-      "id": "11260382397",
-      "title": "kids nike puffer therma fit jacket",
-      "url": "https://www.vinted.co.uk/items/11260382397-kids-nike-puffer-therma-fit-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 21,
-      "estimatedNetProfit": 34.67,
-      "roi": 165.1,
-      "score": 91
-    },
-    {
-      "at": "2026-12-18T23:31:37.172Z",
-      "platform": "VINTED",
-      "id": "11260700097",
-      "title": "thin nike puffer coat",
-      "url": "https://www.vinted.co.uk/items/11260700097-thin-nike-puffer-coat",
-      "modelId": "nike-puffer",
-      "buyPrice": 7,
-      "estimatedNetProfit": 39.29,
-      "roi": 561.29,
-      "score": 92
     }
   ]
 }
