@@ -2196166,7 +2196166,7 @@
   "sellers": {},
   "images": {},
   "cursor": 4,
-  "updatedAt": "2026-12-22T18:13:05.383Z",
+  "updatedAt": "2026-12-22T18:40:12.778Z",
   "lastRotation": {
     "bot": "clothing",
     "selected": [
@@ -2196607,12 +2196607,12 @@
       }
     },
     "lastScanAt": "2026-12-22T18:13:05.383Z",
-    "lastAttemptAt": "2026-12-22T18:13:05.383Z"
+    "lastAttemptAt": "2026-12-22T18:40:12.778Z"
   },
   "diagnostics": {
     "bot": "clothing",
     "radarVersion": 6,
-    "lastRunAt": "2026-12-22T18:13:05.383Z",
+    "lastRunAt": "2026-12-22T18:40:12.778Z",
     "recoveryMode": true,
     "filterProfile": {
       "freshnessMinutes": 15,
@@ -2196628,81 +2196628,32 @@
     "totalSearchGroups": 81,
     "selectedSearches": [
       "Nike Any Clothing Bargain::nike",
-      "Nike Miler Challenger Running Set::nike miler challenger set",
-      "Nike Football Tech Fleece::nike football tech fleece",
-      "Nike ACG GORE-TEX Jacket::nike acg gore tex jacket",
-      "Nike Club Fleece Full-Zip Hoodie::nike club fleece full zip hoodie",
-      "Nike Strike Top Shorts Set::nike strike top shorts set",
-      "Nike Club Fleece Joggers::nike club fleece joggers"
+      "Nike Sportswear Winterised Jacket::nike sportswear winterised jacket",
+      "Nike NOCTA Joggers::nike nocta joggers",
+      "Nike ACG Fleece::nike acg fleece",
+      "Nike Club Fleece Open-Hem Trousers::nike club fleece open hem trousers",
+      "Nike Trail Repel Jacket::nike trail repel jacket",
+      "Jordan Flight Fleece Hoodie::jordan flight fleece hoodie"
     ],
-    "successfulSearches": 7,
-    "failedSearches": 0,
+    "successfulSearches": 0,
+    "failedSearches": 1,
     "confirmedEmptySearches": 0,
-    "catalogMarkers": 1735,
-    "catalogItems": 815,
-    "candidateItems": 332,
-    "freshItems": 141,
+    "catalogMarkers": 0,
+    "catalogItems": 0,
+    "candidateItems": 0,
+    "freshItems": 0,
     "freshByAge": 0,
-    "freshByNewId": 141,
-    "qualifyingAlerts": 73,
-    "deliveredAlerts": 73,
+    "freshByNewId": 0,
+    "qualifyingAlerts": 0,
+    "deliveredAlerts": 0,
     "discordFailures": 0,
     "pendingDeliveries": 0,
-    "rejects": {
-      "price": 26,
-      "condition": 29,
-      "size": 6,
-      "recovery-no-fresh-signal": 102,
-      "keyword": 3,
-      "detail-budget-exhausted": 4
+    "rejects": {},
+    "failures": {
+      "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 43s"
     },
-    "failures": {},
-    "healthyScan": true,
-    "detailFetches": 6,
-    "qualifyingByCondition": {
-      "newWithoutTags": 8,
-      "veryGood": 54,
-      "newWithTags": 11
-    },
-    "deliveredByCondition": {
-      "newWithoutTags": 8,
-      "veryGood": 54,
-      "newWithTags": 11
-    },
-    "duplicateSuppressed": 89,
-    "techFleeceAlerts": 3,
-    "healthReason": "all-selected-searches-completed",
-    "discordRoutes": [
-      {
-        "configuredAs": "newWithoutTags",
-        "webhookId": "1541037387969462303",
-        "channelId": "1541036356384329819",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's NWOT Bot",
-        "detectedCondition": "newWithoutTags",
-        "inspectionError": null
-      },
-      {
-        "configuredAs": "newWithTags",
-        "webhookId": "1541040362997547048",
-        "channelId": "1541040152372183140",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's New With Tags Bot",
-        "detectedCondition": "newWithTags",
-        "inspectionError": null
-      },
-      {
-        "configuredAs": "veryGood",
-        "webhookId": "1541040545483198516",
-        "channelId": "1541040213780992171",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's Very Good Condition Bot",
-        "detectedCondition": "veryGood",
-        "inspectionError": null
-      }
-    ],
-    "discordRouteAutoCorrected": false,
-    "discordRouteWarnings": []
+    "healthyScan": false,
+    "healthReason": "vinted-block-or-challenge"
   },
   "radarVersion": 6,
   "pendingDeliveries": {},
@@ -2255853,5 +2255804,6 @@
     "11257748823": "2026-12-22T18:17:08.259Z",
     "11252588341": "2026-12-22T18:17:10.590Z",
     "11245196940": "2026-12-22T18:17:13.168Z"
-  }
+  },
+  "cooldownUntil": "2026-12-22T18:41:29.838Z"
 }
