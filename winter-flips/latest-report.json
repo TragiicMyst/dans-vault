@@ -2,38 +2,53 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-22T04:30:30.858Z",
+    "startedAt": "2026-12-22T12:04:52.013Z",
     "searchGroups": [
-      "tnf-baltoro:north-face-baltoro-jacket",
-      "tnf-summit-down:north-face-summit-series-down",
-      "rab-microlight:rab-microlight-alpine",
-      "rab-neutrino:rab-neutrino-pro",
-      "rab-electron:rab-electron-pro",
-      "patagonia-down-sweater:patagonia-down-sweater-jacket",
-      "patagonia-down-sweater:patagonia-down-sweater-hoody",
-      "patagonia-fitz-roy:patagonia-fitz-roy-down"
+      "hunter:rab-puffer",
+      "hunter:rab-down-jacket",
+      "hunter:patagonia-puffer",
+      "hunter:arcteryx-jacket",
+      "hunter:arc-teryx-puffer",
+      "hunter:ralph-lauren-puffer",
+      "hunter:polo-puffer-jacket",
+      "hunter:nike-puffer-jacket"
     ],
-    "vintedItems": 0,
-    "freshItems": 0,
+    "vintedItems": 280,
+    "freshItems": 24,
     "freshByAge": 0,
-    "freshByNewId": 0,
+    "freshByNewId": 24,
     "bootstrapBlocked": 0,
-    "staleBlocked": 0,
-    "candidates": 0,
-    "alerts": 0,
+    "staleBlocked": 2,
+    "candidates": 13,
+    "alerts": 2,
     "supplyVacuumAlerts": 0,
-    "failures": [
-      "Vinted north face baltoro jacket: Vinted HTTP 403",
-      "Vinted north face summit series down: Vinted HTTP 403",
-      "Vinted rab microlight alpine: Vinted HTTP 403",
-      "Vinted rab neutrino pro: Vinted HTTP 403",
-      "Vinted rab electron pro: Vinted HTTP 403",
-      "Vinted patagonia down sweater jacket: Vinted HTTP 403",
-      "Vinted patagonia down sweater hoody: Vinted HTTP 403",
-      "Vinted patagonia fitz roy down: Vinted HTTP 403"
-    ]
+    "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-22T12:05:01.886Z",
+      "platform": "VINTED",
+      "id": "11293854493",
+      "title": "boys nike puffer coat",
+      "url": "https://www.vinted.co.uk/items/11293854493-boys-nike-puffer-coat",
+      "modelId": "nike-puffer",
+      "buyPrice": 7,
+      "estimatedNetProfit": 46.52,
+      "roi": 664.57,
+      "score": 87
+    },
+    {
+      "at": "2026-12-22T12:04:58.809Z",
+      "platform": "VINTED",
+      "id": "11293765974",
+      "title": "brand new ralph lauren jacket",
+      "url": "https://www.vinted.co.uk/items/11293765974-brand-new-ralph-lauren-jacket",
+      "modelId": "ralph-lauren-puffer",
+      "buyPrice": 32,
+      "estimatedNetProfit": 38.52,
+      "roi": 120.38,
+      "score": 87
+    },
     {
       "at": "2026-12-22T04:27:32.883Z",
       "platform": "VINTED",
@@ -249,30 +264,6 @@
       "estimatedNetProfit": 47.23,
       "roi": 674.71,
       "score": 92
-    },
-    {
-      "at": "2026-12-21T17:24:53.033Z",
-      "platform": "VINTED",
-      "id": "11282190227",
-      "title": "grey nike puffer coat",
-      "url": "https://www.vinted.co.uk/items/11282190227-grey-nike-puffer-coat",
-      "modelId": "nike-puffer",
-      "buyPrice": 6,
-      "estimatedNetProfit": 38.32,
-      "roi": 638.67,
-      "score": 92
-    },
-    {
-      "at": "2026-12-21T17:24:50.257Z",
-      "platform": "VINTED",
-      "id": "11288079516",
-      "title": "polo jacket",
-      "url": "https://www.vinted.co.uk/items/11288079516-polo-jacket",
-      "modelId": "ralph-lauren-puffer",
-      "buyPrice": 30,
-      "estimatedNetProfit": 40.56,
-      "roi": 135.2,
-      "score": 87
     }
   ]
 }
