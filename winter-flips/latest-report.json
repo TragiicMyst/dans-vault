@@ -2,16 +2,16 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-23T11:02:00.495Z",
+    "startedAt": "2026-12-23T17:53:40.994Z",
     "searchGroups": [
-      "patagonia-down-sweater:patagonia-down-sweater-hoody",
-      "patagonia-fitz-roy:patagonia-fitz-roy-down",
-      "arcteryx-cerium:arcteryx-cerium-jacket",
-      "arcteryx-cerium:arc-teryx-cerium",
-      "arcteryx-thorium:arcteryx-thorium-jacket",
-      "arcteryx-thorium:arc-teryx-thorium",
-      "ralph-lauren-puffer:ralph-lauren-puffer-jacket",
-      "ralph-lauren-puffer:polo-ralph-lauren-down-jacket"
+      "hunter:polo-puffer-jacket",
+      "hunter:nike-puffer-jacket",
+      "hunter:berghaus-puffer",
+      "hunter:napapijri-jacket",
+      "tnf-1996-nuptse:north-face-nuptse-700",
+      "tnf-1996-nuptse:north-face-1996-nuptse",
+      "tnf-himalayan:north-face-himalayan-puffer",
+      "tnf-himalayan:north-face-hmlyn-parka"
     ],
     "vintedItems": 0,
     "freshItems": 0,
@@ -23,14 +23,14 @@
     "alerts": 0,
     "supplyVacuumAlerts": 0,
     "failures": [
-      "Vinted patagonia down sweater hoody: Vinted HTTP 403",
-      "Vinted patagonia fitz roy down: Vinted HTTP 403",
-      "Vinted arcteryx cerium jacket: Vinted HTTP 403",
-      "Vinted arc teryx cerium: Vinted HTTP 403",
-      "Vinted arcteryx thorium jacket: Vinted HTTP 403",
-      "Vinted arc teryx thorium: Vinted HTTP 403",
-      "Vinted ralph lauren puffer jacket: Vinted HTTP 403",
-      "Vinted polo ralph lauren down jacket: Vinted HTTP 403"
+      "Vinted polo puffer jacket: Vinted HTTP 403",
+      "Vinted nike puffer jacket: Vinted HTTP 403",
+      "Vinted berghaus puffer: Vinted HTTP 403",
+      "Vinted napapijri jacket: Vinted HTTP 403",
+      "Vinted north face nuptse 700: Vinted HTTP 403",
+      "Vinted north face 1996 nuptse: Vinted HTTP 403",
+      "Vinted north face himalayan puffer: Vinted HTTP 403",
+      "Vinted north face hmlyn parka: Vinted HTTP 403"
     ]
   },
   "topRecent": [
