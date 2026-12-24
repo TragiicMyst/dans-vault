@@ -2,38 +2,89 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-24T09:37:18.987Z",
+    "startedAt": "2026-12-24T16:52:39.803Z",
     "searchGroups": [
-      "hunter:patagonia-puffer",
-      "hunter:arcteryx-jacket",
-      "hunter:arc-teryx-puffer",
-      "hunter:ralph-lauren-puffer",
-      "hunter:polo-puffer-jacket",
-      "hunter:nike-puffer-jacket",
-      "hunter:berghaus-puffer",
-      "hunter:napapijri-jacket"
+      "ralph-lauren-puffer:ralph-lauren-puffer-jacket",
+      "ralph-lauren-puffer:polo-ralph-lauren-down-jacket",
+      "nike-puffer:nike-puffer-jacket-mens",
+      "nike-puffer:nike-down-jacket",
+      "berghaus-down:berghaus-down-jacket",
+      "berghaus-down:berghaus-puffer-jacket",
+      "napapijri-skidoo:napapijri-skidoo-jacket",
+      "napapijri-skidoo:napapijri-rainforest-winter"
     ],
-    "vintedItems": 0,
-    "freshItems": 0,
+    "vintedItems": 270,
+    "freshItems": 91,
     "freshByAge": 0,
-    "freshByNewId": 0,
+    "freshByNewId": 91,
     "bootstrapBlocked": 0,
-    "staleBlocked": 0,
-    "candidates": 0,
-    "alerts": 0,
+    "staleBlocked": 1,
+    "candidates": 55,
+    "alerts": 5,
     "supplyVacuumAlerts": 0,
-    "failures": [
-      "Vinted patagonia puffer: Vinted HTTP 403",
-      "Vinted arcteryx jacket: Vinted HTTP 403",
-      "Vinted arc teryx puffer: Vinted HTTP 403",
-      "Vinted ralph lauren puffer: Vinted HTTP 403",
-      "Vinted polo puffer jacket: Vinted HTTP 403",
-      "Vinted nike puffer jacket: Vinted HTTP 403",
-      "Vinted berghaus puffer: Vinted HTTP 403",
-      "Vinted napapijri jacket: Vinted HTTP 403"
-    ]
+    "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-24T16:52:52.662Z",
+      "platform": "VINTED",
+      "id": "11305545061",
+      "title": "napapijri skidoo tribe jacket",
+      "url": "https://www.vinted.co.uk/items/11305545061-napapijri-skidoo-tribe-jacket",
+      "modelId": "napapijri-skidoo",
+      "buyPrice": 12,
+      "estimatedNetProfit": 58.01,
+      "roi": 483.42,
+      "score": 91
+    },
+    {
+      "at": "2026-12-24T16:52:49.831Z",
+      "platform": "VINTED",
+      "id": "11302358914",
+      "title": "mens berghaus puffer",
+      "url": "https://www.vinted.co.uk/items/11302358914-mens-berghaus-puffer",
+      "modelId": "berghaus-down",
+      "buyPrice": 3,
+      "estimatedNetProfit": 45.35,
+      "roi": 1511.67,
+      "score": 90
+    },
+    {
+      "at": "2026-12-24T16:52:48.987Z",
+      "platform": "VINTED",
+      "id": "11308472729",
+      "title": "berghaus down jacket kids",
+      "url": "https://www.vinted.co.uk/items/11308472729-berghaus-down-jacket-kids",
+      "modelId": "berghaus-down",
+      "buyPrice": 13,
+      "estimatedNetProfit": 39.29,
+      "roi": 302.23,
+      "score": 85
+    },
+    {
+      "at": "2026-12-24T16:52:45.662Z",
+      "platform": "VINTED",
+      "id": "11305828923",
+      "title": "mens nike puffer jacket large therma fit club mens puffer jacket",
+      "url": "https://www.vinted.co.uk/items/11305828923-mens-nike-puffer-jacket-large-therma-fit-club-mens-puffer-jacket",
+      "modelId": "nike-puffer",
+      "buyPrice": 4,
+      "estimatedNetProfit": 56.81,
+      "roi": 1420.25,
+      "score": 92
+    },
+    {
+      "at": "2026-12-24T16:52:43.660Z",
+      "platform": "VINTED",
+      "id": "11304382248",
+      "title": "polo ralph lauren shirt",
+      "url": "https://www.vinted.co.uk/items/11304382248-polo-ralph-lauren-shirt",
+      "modelId": "ralph-lauren-puffer",
+      "buyPrice": 28,
+      "estimatedNetProfit": 53.45,
+      "roi": 190.89,
+      "score": 98
+    },
     {
       "at": "2026-12-22T19:06:34.672Z",
       "platform": "VINTED",
@@ -213,66 +264,6 @@
       "estimatedNetProfit": 50.26,
       "roi": 2513,
       "score": 92
-    },
-    {
-      "at": "2026-12-21T17:30:54.517Z",
-      "platform": "VINTED",
-      "id": "11281716517",
-      "title": "nike puffer jacket",
-      "url": "https://www.vinted.co.uk/items/11281716517-nike-puffer-jacket",
-      "modelId": "nike-puffer",
-      "buyPrice": 2,
-      "estimatedNetProfit": 56.42,
-      "roi": 2821,
-      "score": 92
-    },
-    {
-      "at": "2026-12-21T17:30:53.589Z",
-      "platform": "VINTED",
-      "id": "11288340932",
-      "title": "nike puffer coat",
-      "url": "https://www.vinted.co.uk/items/11288340932-nike-puffer-coat",
-      "modelId": "nike-puffer",
-      "buyPrice": 10,
-      "estimatedNetProfit": 43.94,
-      "roi": 439.4,
-      "score": 92
-    },
-    {
-      "at": "2026-12-21T17:27:59.254Z",
-      "platform": "VINTED",
-      "id": "11272132087",
-      "title": "patagonia mens down sweater puffer jacket black size m style 84675",
-      "url": "https://www.vinted.co.uk/items/11272132087-patagonia-mens-down-sweater-puffer-jacket-black-size-m-style-84675",
-      "modelId": "patagonia-down-sweater",
-      "buyPrice": 10,
-      "estimatedNetProfit": 74.57,
-      "roi": 745.7,
-      "score": 93
-    },
-    {
-      "at": "2026-12-21T17:27:58.695Z",
-      "platform": "VINTED",
-      "id": "11272308772",
-      "title": "mens patagonia medium down sweater insulated jacket",
-      "url": "https://www.vinted.co.uk/items/11272308772-mens-patagonia-medium-down-sweater-insulated-jacket",
-      "modelId": "patagonia-down-sweater",
-      "buyPrice": 2,
-      "estimatedNetProfit": 83.01,
-      "roi": 4150.5,
-      "score": 93
-    },
-    {
-      "at": "2026-12-21T17:27:55.976Z",
-      "platform": "VINTED",
-      "id": "11278697441",
-      "title": "rab microlight summit down jacket",
-      "url": "https://www.vinted.co.uk/items/11278697441-rab-microlight-summit-down-jacket",
-      "modelId": "rab-microlight",
-      "buyPrice": 11,
-      "estimatedNetProfit": 53.86,
-      "roi": 489.64,
-      "score": 93
     }
   ]
 }
