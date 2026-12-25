@@ -1,22 +1,14 @@
 {
-  "generatedAt": "2026-12-25T09:25:25.893Z",
-  "stateUpdatedAt": "2026-12-25T09:25:25.893Z",
-  "lastAttemptAt": "2026-12-25T09:25:25.893Z",
+  "generatedAt": "2026-12-25T09:26:11.018Z",
+  "stateUpdatedAt": "2026-12-25T09:26:11.018Z",
+  "lastAttemptAt": "2026-12-25T09:26:11.018Z",
   "lastScanAt": "2026-12-24T09:55:57.340Z",
   "cooldownUntil": "2026-12-25T09:26:43.094Z",
   "healthyScan": false,
-  "healthReason": "vinted-block-or-challenge",
-  "selectedSearches": [
-    "Nike Any Clothing Bargain::nike",
-    "Nike Football Shirt::nike football shirt",
-    "Nike Training Top::nike training top",
-    "Nike Dri-FIT Top::nike dri fit top",
-    "Nike Quarter Zip::nike quarter zip",
-    "Nike Fleece::nike fleece",
-    "Nike Gilet::nike gilet"
-  ],
+  "healthReason": "Vinted cooldown active until 2026-12-25T09:26:43.094Z",
+  "selectedSearches": [],
   "successfulSearches": 0,
-  "failedSearches": 1,
+  "failedSearches": 0,
   "catalogMarkers": 0,
   "catalogItems": 0,
   "candidateItems": 0,
@@ -33,7 +25,5 @@
   "pendingDeliveries": 0,
   "detailFetches": 0,
   "rejects": {},
-  "failures": {
-    "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 43s"
-  }
+  "failures": {}
 }
