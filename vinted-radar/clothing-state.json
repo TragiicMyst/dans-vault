@@ -2202817,7 +2202817,7 @@
   "sellers": {},
   "images": {},
   "cursor": 4,
-  "updatedAt": "2026-12-25T09:26:11.018Z",
+  "updatedAt": "2026-12-25T16:46:42.428Z",
   "lastRotation": {
     "bot": "clothing",
     "selected": [
@@ -2203258,12 +2203258,12 @@
       }
     },
     "lastScanAt": "2026-12-24T09:55:57.340Z",
-    "lastAttemptAt": "2026-12-25T09:26:11.018Z"
+    "lastAttemptAt": "2026-12-25T16:46:42.428Z"
   },
   "diagnostics": {
     "bot": "clothing",
     "radarVersion": 6,
-    "lastRunAt": "2026-12-25T09:26:11.018Z",
+    "lastRunAt": "2026-12-25T16:46:42.428Z",
     "recoveryMode": true,
     "filterProfile": {
       "freshnessMinutes": 15,
@@ -2203277,9 +2203277,17 @@
       "defaultScore": 55
     },
     "totalSearchGroups": 81,
-    "selectedSearches": [],
+    "selectedSearches": [
+      "Nike Any Clothing Bargain::nike",
+      "Nike Football Shirt::nike football shirt",
+      "Nike Training Top::nike training top",
+      "Nike Dri-FIT Top::nike dri fit top",
+      "Nike Quarter Zip::nike quarter zip",
+      "Nike Fleece::nike fleece",
+      "Nike Gilet::nike gilet"
+    ],
     "successfulSearches": 0,
-    "failedSearches": 0,
+    "failedSearches": 1,
     "confirmedEmptySearches": 0,
     "catalogMarkers": 0,
     "catalogItems": 0,
@@ -2203292,9 +2203300,11 @@
     "discordFailures": 0,
     "pendingDeliveries": 0,
     "rejects": {},
-    "failures": {},
+    "failures": {
+      "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 44s"
+    },
     "healthyScan": false,
-    "healthReason": "Vinted cooldown active until 2026-12-25T09:26:43.094Z"
+    "healthReason": "vinted-block-or-challenge"
   },
   "radarVersion": 6,
   "pendingDeliveries": {},
@@ -2262711,5 +2262721,5 @@
     "11300651657": "2026-12-24T10:03:17.013Z",
     "11300551945": "2026-12-24T10:03:18.994Z"
   },
-  "cooldownUntil": "2026-12-25T09:26:43.094Z"
+  "cooldownUntil": "2026-12-25T16:47:59.364Z"
 }
