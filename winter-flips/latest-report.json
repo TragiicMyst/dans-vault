@@ -2,16 +2,16 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-25T21:00:10.156Z",
+    "startedAt": "2026-12-26T00:51:45.833Z",
     "searchGroups": [
-      "napapijri-skidoo:napapijri-skidoo-jacket",
-      "napapijri-skidoo:napapijri-rainforest-winter",
-      "hunter:north-face-coat",
-      "hunter:north-face-puffer",
-      "hunter:north-face-700",
-      "hunter:mens-north-face-jacket",
-      "hunter:rab-puffer",
-      "hunter:rab-down-jacket"
+      "rab-electron:rab-electron-pro",
+      "patagonia-down-sweater:patagonia-down-sweater-jacket",
+      "patagonia-down-sweater:patagonia-down-sweater-hoody",
+      "patagonia-fitz-roy:patagonia-fitz-roy-down",
+      "arcteryx-cerium:arcteryx-cerium-jacket",
+      "arcteryx-cerium:arc-teryx-cerium",
+      "arcteryx-thorium:arcteryx-thorium-jacket",
+      "arcteryx-thorium:arc-teryx-thorium"
     ],
     "vintedItems": 0,
     "freshItems": 0,
@@ -23,14 +23,14 @@
     "alerts": 0,
     "supplyVacuumAlerts": 0,
     "failures": [
-      "Vinted napapijri skidoo jacket: Vinted HTTP 403",
-      "Vinted napapijri rainforest winter: Vinted HTTP 403",
-      "Vinted north face coat: Vinted HTTP 403",
-      "Vinted north face puffer: Vinted HTTP 403",
-      "Vinted north face 700: Vinted HTTP 403",
-      "Vinted mens north face jacket: Vinted HTTP 403",
-      "Vinted rab puffer: Vinted HTTP 403",
-      "Vinted rab down jacket: Vinted HTTP 403"
+      "Vinted rab electron pro: Vinted HTTP 403",
+      "Vinted patagonia down sweater jacket: Vinted HTTP 403",
+      "Vinted patagonia down sweater hoody: Vinted HTTP 403",
+      "Vinted patagonia fitz roy down: Vinted HTTP 403",
+      "Vinted arcteryx cerium jacket: Vinted HTTP 403",
+      "Vinted arc teryx cerium: Vinted HTTP 403",
+      "Vinted arcteryx thorium jacket: Vinted HTTP 403",
+      "Vinted arc teryx thorium: Vinted HTTP 403"
     ]
   },
   "topRecent": [
