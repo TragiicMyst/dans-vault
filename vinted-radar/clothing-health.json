@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T01:51:11.659Z",
-  "stateUpdatedAt": "2026-12-26T01:51:11.659Z",
-  "lastAttemptAt": "2026-12-26T01:51:11.659Z",
+  "generatedAt": "2026-12-26T07:58:56.400Z",
+  "stateUpdatedAt": "2026-12-26T07:58:56.400Z",
+  "lastAttemptAt": "2026-12-26T07:58:56.400Z",
   "lastScanAt": "2026-12-24T09:55:57.340Z",
-  "cooldownUntil": "2026-12-26T01:52:28.503Z",
+  "cooldownUntil": "2026-12-26T08:00:13.590Z",
   "healthyScan": false,
   "healthReason": "vinted-block-or-challenge",
   "selectedSearches": [
@@ -34,6 +34,6 @@
   "detailFetches": 0,
   "rejects": {},
   "failures": {
-    "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 44s"
+    "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 43s"
   }
 }
