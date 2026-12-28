@@ -1,81 +1,39 @@
 {
-  "generatedAt": "2026-12-28T00:16:50.008Z",
-  "stateUpdatedAt": "2026-12-28T00:16:50.008Z",
-  "lastAttemptAt": "2026-12-28T00:16:50.008Z",
+  "generatedAt": "2026-12-28T00:56:07.168Z",
+  "stateUpdatedAt": "2026-12-28T00:56:07.168Z",
+  "lastAttemptAt": "2026-12-28T00:56:07.168Z",
   "lastScanAt": "2026-12-28T00:16:50.008Z",
-  "cooldownUntil": null,
-  "healthyScan": true,
-  "healthReason": "all-selected-searches-completed",
+  "cooldownUntil": "2026-12-28T00:57:23.929Z",
+  "healthyScan": false,
+  "healthReason": "vinted-block-or-challenge",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike SB Clothing::nike sb clothing",
-    "Nike Vest::nike vest",
-    "Nike Air Max Hoodie::nike air max hoodie",
-    "Nike Zip Hoodie::nike zip hoodie",
-    "Nike Hoodie::nike hoodie",
-    "Nike Sweatshirt::nike sweatshirt"
+    "Nike Track Jacket::nike track jacket",
+    "Nike Joggers::nike joggers",
+    "Nike Trousers::nike trousers",
+    "Nike Sportswear Hoodie::nike sportswear hoodie",
+    "Nike Sportswear Jacket::nike sportswear jacket",
+    "Nike Tech Fleece Windrunner::nike tech fleece windrunner"
   ],
-  "successfulSearches": 7,
-  "failedSearches": 0,
-  "catalogMarkers": 1341,
-  "catalogItems": 979,
-  "candidateItems": 280,
-  "freshItems": 271,
-  "qualifyingAlerts": 133,
-  "qualifyingByCondition": {
-    "veryGood": 112,
-    "newWithTags": 11,
-    "newWithoutTags": 10
-  },
-  "deliveredAlerts": 133,
-  "deliveredByCondition": {
-    "veryGood": 112,
-    "newWithTags": 11,
-    "newWithoutTags": 10
-  },
-  "duplicateSuppressed": 7,
+  "successfulSearches": 0,
+  "failedSearches": 1,
+  "catalogMarkers": 0,
+  "catalogItems": 0,
+  "candidateItems": 0,
+  "freshItems": 0,
+  "qualifyingAlerts": 0,
+  "qualifyingByCondition": {},
+  "deliveredAlerts": 0,
+  "deliveredByCondition": {},
+  "duplicateSuppressed": 0,
   "discordFailures": 0,
-  "discordRoutes": [
-    {
-      "configuredAs": "newWithoutTags",
-      "webhookId": "1541037387969462303",
-      "channelId": "1541036356384329819",
-      "guildId": "1540743210488430592",
-      "webhookName": "Dan's NWOT Bot",
-      "detectedCondition": "newWithoutTags",
-      "inspectionError": null
-    },
-    {
-      "configuredAs": "newWithTags",
-      "webhookId": "1541040362997547048",
-      "channelId": "1541040152372183140",
-      "guildId": "1540743210488430592",
-      "webhookName": "Dan's New With Tags Bot",
-      "detectedCondition": "newWithTags",
-      "inspectionError": null
-    },
-    {
-      "configuredAs": "veryGood",
-      "webhookId": "1541040545483198516",
-      "channelId": "1541040213780992171",
-      "guildId": "1540743210488430592",
-      "webhookName": "Dan's Very Good Condition Bot",
-      "detectedCondition": "veryGood",
-      "inspectionError": null
-    }
-  ],
+  "discordRoutes": [],
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 6,
-  "rejects": {
-    "price": 51,
-    "size": 6,
-    "condition": 62,
-    "keyword": 11,
-    "recovery-no-fresh-signal": 2,
-    "detail-budget-exhausted": 7,
-    "weak-margin": 1
-  },
-  "failures": {}
+  "detailFetches": 0,
+  "rejects": {},
+  "failures": {
+    "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 44s"
+  }
 }
