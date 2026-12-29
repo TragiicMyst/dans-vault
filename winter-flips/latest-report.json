@@ -2,29 +2,53 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-29T11:45:34.609Z",
+    "startedAt": "2026-12-29T19:14:13.926Z",
     "searchGroups": [
-      "tnf-himalayan:north-face-himalayan-puffer",
-      "tnf-himalayan:north-face-hmlyn-parka",
-      "tnf-baltoro:north-face-baltoro-jacket",
-      "tnf-summit-down:north-face-summit-series-down",
-      "rab-microlight:rab-microlight-alpine",
-      "rab-neutrino:rab-neutrino-pro",
-      "rab-electron:rab-electron-pro",
-      "patagonia-down-sweater:patagonia-down-sweater-jacket"
+      "hunter:north-face-700",
+      "hunter:mens-north-face-jacket",
+      "hunter:rab-puffer",
+      "hunter:rab-down-jacket",
+      "hunter:patagonia-puffer",
+      "hunter:arcteryx-jacket",
+      "hunter:arc-teryx-puffer",
+      "hunter:ralph-lauren-puffer"
     ],
-    "vintedItems": 144,
-    "freshItems": 23,
+    "vintedItems": 280,
+    "freshItems": 174,
     "freshByAge": 0,
-    "freshByNewId": 23,
+    "freshByNewId": 174,
     "bootstrapBlocked": 0,
-    "staleBlocked": 1,
-    "candidates": 19,
-    "alerts": 6,
+    "staleBlocked": 3,
+    "candidates": 60,
+    "alerts": 2,
     "supplyVacuumAlerts": 0,
     "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-29T19:14:24.679Z",
+      "platform": "VINTED",
+      "id": "11357039763",
+      "title": "kids polo ralph lauren hawthorn reversible down puffer gilet in mustard yellow cobalt blue",
+      "url": "https://www.vinted.co.uk/items/11357039763-kids-polo-ralph-lauren-hawthorn-reversible-down-puffer-gilet-in-mustard-yellow-cobalt-blue",
+      "modelId": "ralph-lauren-puffer",
+      "buyPrice": 40,
+      "estimatedNetProfit": 39.69,
+      "roi": 99.23,
+      "score": 84
+    },
+    {
+      "at": "2026-12-29T19:14:17.954Z",
+      "platform": "VINTED",
+      "id": "11356798111",
+      "title": "rab mens microlight alpine blue l",
+      "url": "https://www.vinted.co.uk/items/11356798111-rab-mens-microlight-alpine-blue-l",
+      "modelId": "rab-microlight",
+      "buyPrice": 11,
+      "estimatedNetProfit": 63.89,
+      "roi": 580.82,
+      "score": 93
+    },
     {
       "at": "2026-12-29T11:45:43.496Z",
       "platform": "VINTED",
@@ -240,30 +264,6 @@
       "estimatedNetProfit": 38.52,
       "roi": 120.38,
       "score": 87
-    },
-    {
-      "at": "2026-12-22T04:27:32.883Z",
-      "platform": "VINTED",
-      "id": "11288986495",
-      "title": "nike puffer jacket ladies brand new",
-      "url": "https://www.vinted.co.uk/items/11288986495-nike-puffer-jacket-ladies-brand-new",
-      "modelId": "nike-puffer",
-      "buyPrice": 1,
-      "estimatedNetProfit": 59.98,
-      "roi": 5998,
-      "score": 92
-    },
-    {
-      "at": "2026-12-22T04:24:34.999Z",
-      "platform": "VINTED",
-      "id": "11289948171",
-      "title": "rab microlight long sleeve down jacket",
-      "url": "https://www.vinted.co.uk/items/11289948171-rab-microlight-long-sleeve-down-jacket",
-      "modelId": "rab-microlight",
-      "buyPrice": 1,
-      "estimatedNetProfit": 57.47,
-      "roi": 5747,
-      "score": 93
     }
   ]
 }
