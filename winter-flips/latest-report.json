@@ -2,36 +2,41 @@
   "diagnostics": {
     "version": 2,
     "source": "VINTED",
-    "startedAt": "2026-12-30T07:14:56.237Z",
+    "startedAt": "2026-12-30T15:09:00.769Z",
     "searchGroups": [
-      "hunter:berghaus-puffer",
-      "hunter:napapijri-jacket",
-      "tnf-1996-nuptse:north-face-nuptse-700",
-      "tnf-1996-nuptse:north-face-1996-nuptse",
-      "tnf-himalayan:north-face-himalayan-puffer",
-      "tnf-himalayan:north-face-hmlyn-parka",
-      "tnf-baltoro:north-face-baltoro-jacket",
-      "tnf-summit-down:north-face-summit-series-down"
+      "napapijri-skidoo:napapijri-skidoo-jacket",
+      "napapijri-skidoo:napapijri-rainforest-winter",
+      "hunter:north-face-coat",
+      "hunter:north-face-puffer",
+      "hunter:north-face-700",
+      "hunter:mens-north-face-jacket",
+      "hunter:rab-puffer",
+      "hunter:rab-down-jacket"
     ],
-    "vintedItems": 40,
-    "freshItems": 0,
+    "vintedItems": 268,
+    "freshItems": 88,
     "freshByAge": 0,
-    "freshByNewId": 0,
+    "freshByNewId": 88,
     "bootstrapBlocked": 0,
-    "staleBlocked": 0,
-    "candidates": 0,
-    "alerts": 0,
+    "staleBlocked": 1,
+    "candidates": 11,
+    "alerts": 1,
     "supplyVacuumAlerts": 0,
-    "failures": [
-      "Vinted berghaus puffer: Vinted HTTP 403",
-      "Vinted napapijri jacket: Vinted HTTP 403",
-      "Vinted north face nuptse 700: Vinted HTTP 403",
-      "Vinted north face 1996 nuptse: Vinted HTTP 403",
-      "Vinted north face himalayan puffer: Vinted HTTP 403",
-      "Vinted north face hmlyn parka: Vinted HTTP 403"
-    ]
+    "failures": []
   },
   "topRecent": [
+    {
+      "at": "2026-12-30T15:09:02.601Z",
+      "platform": "VINTED",
+      "id": "11348669441",
+      "title": "napapijri skidoo jacket",
+      "url": "https://www.vinted.co.uk/items/11348669441-napapijri-skidoo-jacket",
+      "modelId": "napapijri-skidoo",
+      "buyPrice": 7,
+      "estimatedNetProfit": 60.4,
+      "roi": 862.86,
+      "score": 90
+    },
     {
       "at": "2026-12-30T00:39:35.371Z",
       "platform": "VINTED",
@@ -259,18 +264,6 @@
       "estimatedNetProfit": 42.3,
       "roi": 384.55,
       "score": 90
-    },
-    {
-      "at": "2026-12-22T19:06:34.175Z",
-      "platform": "VINTED",
-      "id": "11293326362",
-      "title": "berghaus puffer",
-      "url": "https://www.vinted.co.uk/items/11293326362-berghaus-puffer",
-      "modelId": "berghaus-down",
-      "buyPrice": 14,
-      "estimatedNetProfit": 37.6,
-      "roi": 268.57,
-      "score": 89
     }
   ]
 }
