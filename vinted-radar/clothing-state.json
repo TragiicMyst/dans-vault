@@ -2221453,7 +2221453,7 @@
   "sellers": {},
   "images": {},
   "cursor": 4,
-  "updatedAt": "2026-12-31T06:49:23.476Z",
+  "updatedAt": "2026-12-31T11:51:54.645Z",
   "lastRotation": {
     "bot": "clothing",
     "selected": [
@@ -2221894,12 +2221894,12 @@
       }
     },
     "lastScanAt": "2026-12-31T06:49:23.476Z",
-    "lastAttemptAt": "2026-12-31T06:49:23.476Z"
+    "lastAttemptAt": "2026-12-31T11:51:54.645Z"
   },
   "diagnostics": {
     "bot": "clothing",
     "radarVersion": 6,
-    "lastRunAt": "2026-12-31T06:49:23.476Z",
+    "lastRunAt": "2026-12-31T11:51:54.645Z",
     "recoveryMode": true,
     "filterProfile": {
       "freshnessMinutes": 15,
@@ -2221915,80 +2221915,32 @@
     "totalSearchGroups": 81,
     "selectedSearches": [
       "Nike Any Clothing Bargain::nike",
-      "Nike Track Jacket::nike track jacket",
-      "Nike Joggers::nike joggers",
-      "Nike Trousers::nike trousers",
-      "Nike Sportswear Hoodie::nike sportswear hoodie",
-      "Nike Sportswear Jacket::nike sportswear jacket",
-      "Nike Tech Fleece Windrunner::nike tech fleece windrunner"
+      "Nike Puffer Jacket::nike puffer jacket",
+      "Nike NOCTA Track Jacket::nike nocta track jacket",
+      "Nike Miler Shorts::nike miler shorts",
+      "Nike Tech Fleece Full-Zip Hoodie::nike tech fleece full zip hoodie",
+      "Nike ACG Canwell Glacier Jacket::nike acg canwell glacier",
+      "Nike Strike Tracksuit::nike strike tracksuit"
     ],
-    "successfulSearches": 7,
-    "failedSearches": 0,
+    "successfulSearches": 0,
+    "failedSearches": 1,
     "confirmedEmptySearches": 0,
-    "catalogMarkers": 1440,
-    "catalogItems": 1002,
-    "candidateItems": 267,
-    "freshItems": 256,
+    "catalogMarkers": 0,
+    "catalogItems": 0,
+    "candidateItems": 0,
+    "freshItems": 0,
     "freshByAge": 0,
-    "freshByNewId": 256,
-    "qualifyingAlerts": 160,
-    "deliveredAlerts": 160,
+    "freshByNewId": 0,
+    "qualifyingAlerts": 0,
+    "deliveredAlerts": 0,
     "discordFailures": 0,
     "pendingDeliveries": 0,
-    "rejects": {
-      "condition": 55,
-      "price": 26,
-      "keyword": 11,
-      "size": 3,
-      "clothing-variety-cap": 1
+    "rejects": {},
+    "failures": {
+      "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 44s"
     },
-    "failures": {},
-    "healthyScan": true,
-    "detailFetches": 5,
-    "qualifyingByCondition": {
-      "veryGood": 122,
-      "newWithTags": 22,
-      "newWithoutTags": 16
-    },
-    "deliveredByCondition": {
-      "veryGood": 122,
-      "newWithTags": 22,
-      "newWithoutTags": 16
-    },
-    "duplicateSuppressed": 11,
-    "techFleeceAlerts": 61,
-    "healthReason": "all-selected-searches-completed",
-    "discordRoutes": [
-      {
-        "configuredAs": "newWithoutTags",
-        "webhookId": "1541037387969462303",
-        "channelId": "1541036356384329819",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's NWOT Bot",
-        "detectedCondition": "newWithoutTags",
-        "inspectionError": null
-      },
-      {
-        "configuredAs": "newWithTags",
-        "webhookId": "1541040362997547048",
-        "channelId": "1541040152372183140",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's New With Tags Bot",
-        "detectedCondition": "newWithTags",
-        "inspectionError": null
-      },
-      {
-        "configuredAs": "veryGood",
-        "webhookId": "1541040545483198516",
-        "channelId": "1541040213780992171",
-        "guildId": "1540743210488430592",
-        "webhookName": "Dan's Very Good Condition Bot",
-        "detectedCondition": "veryGood",
-        "inspectionError": null
-      }
-    ],
-    "discordRouteAutoCorrected": false,
-    "discordRouteWarnings": []
+    "healthyScan": false,
+    "healthReason": "vinted-block-or-challenge"
   },
   "radarVersion": 6,
   "pendingDeliveries": {},
@@ -2282104,5 +2282056,6 @@
     "11292619419": "2026-12-31T06:56:45.642Z",
     "11279551263": "2026-12-31T06:56:47.953Z",
     "11268413813": "2026-12-31T06:56:51.168Z"
-  }
+  },
+  "cooldownUntil": "2026-12-31T11:53:11.740Z"
 }

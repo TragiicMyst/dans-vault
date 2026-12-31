@@ -1,79 +1,39 @@
 {
-  "generatedAt": "2026-12-31T06:49:23.476Z",
-  "stateUpdatedAt": "2026-12-31T06:49:23.476Z",
-  "lastAttemptAt": "2026-12-31T06:49:23.476Z",
+  "generatedAt": "2026-12-31T11:51:54.645Z",
+  "stateUpdatedAt": "2026-12-31T11:51:54.645Z",
+  "lastAttemptAt": "2026-12-31T11:51:54.645Z",
   "lastScanAt": "2026-12-31T06:49:23.476Z",
-  "cooldownUntil": null,
-  "healthyScan": true,
-  "healthReason": "all-selected-searches-completed",
+  "cooldownUntil": "2026-12-31T11:53:11.740Z",
+  "healthyScan": false,
+  "healthReason": "vinted-block-or-challenge",
   "selectedSearches": [
     "Nike Any Clothing Bargain::nike",
-    "Nike Track Jacket::nike track jacket",
-    "Nike Joggers::nike joggers",
-    "Nike Trousers::nike trousers",
-    "Nike Sportswear Hoodie::nike sportswear hoodie",
-    "Nike Sportswear Jacket::nike sportswear jacket",
-    "Nike Tech Fleece Windrunner::nike tech fleece windrunner"
+    "Nike Puffer Jacket::nike puffer jacket",
+    "Nike NOCTA Track Jacket::nike nocta track jacket",
+    "Nike Miler Shorts::nike miler shorts",
+    "Nike Tech Fleece Full-Zip Hoodie::nike tech fleece full zip hoodie",
+    "Nike ACG Canwell Glacier Jacket::nike acg canwell glacier",
+    "Nike Strike Tracksuit::nike strike tracksuit"
   ],
-  "successfulSearches": 7,
-  "failedSearches": 0,
-  "catalogMarkers": 1440,
-  "catalogItems": 1002,
-  "candidateItems": 267,
-  "freshItems": 256,
-  "qualifyingAlerts": 160,
-  "qualifyingByCondition": {
-    "veryGood": 122,
-    "newWithTags": 22,
-    "newWithoutTags": 16
-  },
-  "deliveredAlerts": 160,
-  "deliveredByCondition": {
-    "veryGood": 122,
-    "newWithTags": 22,
-    "newWithoutTags": 16
-  },
-  "duplicateSuppressed": 11,
+  "successfulSearches": 0,
+  "failedSearches": 1,
+  "catalogMarkers": 0,
+  "catalogItems": 0,
+  "candidateItems": 0,
+  "freshItems": 0,
+  "qualifyingAlerts": 0,
+  "qualifyingByCondition": {},
+  "deliveredAlerts": 0,
+  "deliveredByCondition": {},
+  "duplicateSuppressed": 0,
   "discordFailures": 0,
-  "discordRoutes": [
-    {
-      "configuredAs": "newWithoutTags",
-      "webhookId": "1541037387969462303",
-      "channelId": "1541036356384329819",
-      "guildId": "1540743210488430592",
-      "webhookName": "Dan's NWOT Bot",
-      "detectedCondition": "newWithoutTags",
-      "inspectionError": null
-    },
-    {
-      "configuredAs": "newWithTags",
-      "webhookId": "1541040362997547048",
-      "channelId": "1541040152372183140",
-      "guildId": "1540743210488430592",
-      "webhookName": "Dan's New With Tags Bot",
-      "detectedCondition": "newWithTags",
-      "inspectionError": null
-    },
-    {
-      "configuredAs": "veryGood",
-      "webhookId": "1541040545483198516",
-      "channelId": "1541040213780992171",
-      "guildId": "1540743210488430592",
-      "webhookName": "Dan's Very Good Condition Bot",
-      "detectedCondition": "veryGood",
-      "inspectionError": null
-    }
-  ],
+  "discordRoutes": [],
   "discordRouteAutoCorrected": false,
   "discordRouteWarnings": [],
   "pendingDeliveries": 0,
-  "detailFetches": 5,
-  "rejects": {
-    "condition": 55,
-    "price": 26,
-    "keyword": 11,
-    "size": 3,
-    "clothing-variety-cap": 1
-  },
-  "failures": {}
+  "detailFetches": 0,
+  "rejects": {},
+  "failures": {
+    "Nike Any Clothing Bargain::nike": "Vinted guard cooldown active for 44s"
+  }
 }
