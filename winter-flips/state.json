@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "rotationCursor": 32,
-  "lastRunAt": "2027-01-01T18:33:12.820Z",
+  "rotationCursor": 18,
+  "lastRunAt": "2027-01-02T00:05:14.712Z",
   "seen": {
     "VINTED:8948140452": {
       "firstSeenAt": "2026-08-25T21:46:08.766Z",
@@ -40928,71 +40928,71 @@
   },
   "market": {
     "tnf-1996-nuptse:north-face-nuptse-700": {
-      "at": "2027-01-01T10:37:24.928Z",
-      "count": 35,
-      "median": 43,
-      "vintedCount": 35,
-      "vintedMedian": 43,
+      "at": "2027-01-01T23:59:10.905Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11390129739"
     },
     "tnf-1996-nuptse:north-face-1996-nuptse": {
-      "at": "2027-01-01T10:37:24.928Z",
-      "count": 35,
-      "median": 132.5,
-      "vintedCount": 35,
-      "vintedMedian": 132.5,
+      "at": "2027-01-01T23:59:10.905Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11389876290"
     },
     "tnf-himalayan:north-face-himalayan-puffer": {
-      "at": "2027-01-01T10:37:24.928Z",
-      "count": 35,
-      "median": 34.5,
-      "vintedCount": 35,
-      "vintedMedian": 34.5,
+      "at": "2027-01-02T00:02:10.603Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11385549616"
     },
     "tnf-himalayan:north-face-hmlyn-parka": {
-      "at": "2027-01-01T10:37:24.928Z",
-      "count": 7,
+      "at": "2027-01-02T00:02:10.603Z",
+      "count": 0,
       "median": null,
-      "vintedCount": 7,
+      "vintedCount": 0,
       "vintedMedian": null,
       "frontierMaxId": "11315689398"
     },
     "tnf-baltoro:north-face-baltoro-jacket": {
-      "at": "2027-01-01T10:37:24.928Z",
-      "count": 9,
-      "median": 23,
-      "vintedCount": 9,
-      "vintedMedian": 23,
+      "at": "2027-01-02T00:02:10.603Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11294660668"
     },
     "tnf-summit-down:north-face-summit-series-down": {
-      "at": "2027-01-01T10:37:24.928Z",
-      "count": 30,
-      "median": 14,
-      "vintedCount": 30,
-      "vintedMedian": 14,
+      "at": "2027-01-02T00:02:10.603Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11369783595"
     },
     "rab-microlight:rab-microlight-alpine": {
-      "at": "2027-01-01T10:37:24.928Z",
-      "count": 23,
-      "median": 38,
-      "vintedCount": 23,
-      "vintedMedian": 38,
+      "at": "2027-01-02T00:02:10.603Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11382631257"
     },
     "rab-neutrino:rab-neutrino-pro": {
-      "at": "2027-01-01T10:37:24.928Z",
-      "count": 4,
+      "at": "2027-01-02T00:02:10.603Z",
+      "count": 0,
       "median": null,
-      "vintedCount": 4,
+      "vintedCount": 0,
       "vintedMedian": null,
       "frontierMaxId": "11383217023"
     },
     "rab-electron:rab-electron-pro": {
-      "at": "2027-01-01T18:27:08.810Z",
+      "at": "2027-01-02T00:02:10.603Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41000,7 +41000,7 @@
       "frontierMaxId": "11298388388"
     },
     "patagonia-down-sweater:patagonia-down-sweater-jacket": {
-      "at": "2027-01-01T18:27:08.810Z",
+      "at": "2027-01-02T00:02:10.603Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41008,7 +41008,7 @@
       "frontierMaxId": "11283561366"
     },
     "patagonia-down-sweater:patagonia-down-sweater-hoody": {
-      "at": "2027-01-01T18:27:08.810Z",
+      "at": "2027-01-02T00:05:10.227Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41016,7 +41016,7 @@
       "frontierMaxId": "11210282868"
     },
     "patagonia-fitz-roy:patagonia-fitz-roy-down": {
-      "at": "2027-01-01T18:27:08.810Z",
+      "at": "2027-01-02T00:05:10.227Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41024,7 +41024,7 @@
       "frontierMaxId": "11074566338"
     },
     "arcteryx-cerium:arcteryx-cerium-jacket": {
-      "at": "2027-01-01T18:27:08.810Z",
+      "at": "2027-01-02T00:05:10.227Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41032,7 +41032,7 @@
       "frontierMaxId": "11383793354"
     },
     "arcteryx-cerium:arc-teryx-cerium": {
-      "at": "2027-01-01T18:27:08.810Z",
+      "at": "2027-01-02T00:05:10.227Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41040,7 +41040,7 @@
       "frontierMaxId": "11383793354"
     },
     "arcteryx-thorium:arcteryx-thorium-jacket": {
-      "at": "2027-01-01T18:27:08.810Z",
+      "at": "2027-01-02T00:05:10.227Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41048,7 +41048,7 @@
       "frontierMaxId": "11381164816"
     },
     "arcteryx-thorium:arc-teryx-thorium": {
-      "at": "2027-01-01T18:27:08.810Z",
+      "at": "2027-01-02T00:05:10.227Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41056,7 +41056,7 @@
       "frontierMaxId": "11381164816"
     },
     "ralph-lauren-puffer:ralph-lauren-puffer-jacket": {
-      "at": "2027-01-01T18:30:08.552Z",
+      "at": "2027-01-02T00:05:10.227Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41064,7 +41064,7 @@
       "frontierMaxId": "11387780589"
     },
     "ralph-lauren-puffer:polo-ralph-lauren-down-jacket": {
-      "at": "2027-01-01T18:30:08.552Z",
+      "at": "2027-01-02T00:05:10.227Z",
       "count": 0,
       "median": null,
       "vintedCount": 0,
@@ -41184,51 +41184,51 @@
       "frontierMaxId": "11388049226"
     },
     "hunter:arc-teryx-puffer": {
-      "at": "2027-01-01T10:34:24.186Z",
-      "count": 35,
-      "median": 14.5,
-      "vintedCount": 35,
-      "vintedMedian": 14.5,
+      "at": "2027-01-01T23:59:10.905Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11383793354"
     },
     "hunter:ralph-lauren-puffer": {
-      "at": "2027-01-01T10:34:24.186Z",
-      "count": 35,
-      "median": 50.5,
-      "vintedCount": 35,
-      "vintedMedian": 50.5,
+      "at": "2027-01-01T23:59:10.905Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11389641543"
     },
     "hunter:polo-puffer-jacket": {
-      "at": "2027-01-01T10:34:24.186Z",
-      "count": 35,
-      "median": 50,
-      "vintedCount": 35,
-      "vintedMedian": 50,
+      "at": "2027-01-01T23:59:10.905Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11389002823"
     },
     "hunter:nike-puffer-jacket": {
-      "at": "2027-01-01T10:34:24.186Z",
-      "count": 35,
-      "median": 45,
-      "vintedCount": 35,
-      "vintedMedian": 45,
+      "at": "2027-01-01T23:59:10.905Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11389935610"
     },
     "hunter:berghaus-puffer": {
-      "at": "2027-01-01T10:34:24.186Z",
-      "count": 35,
-      "median": 15,
-      "vintedCount": 35,
-      "vintedMedian": 15,
+      "at": "2027-01-01T23:59:10.905Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11390187940"
     },
     "hunter:napapijri-jacket": {
-      "at": "2027-01-01T10:34:24.186Z",
-      "count": 35,
-      "median": 16.5,
-      "vintedCount": 35,
-      "vintedMedian": 16.5,
+      "at": "2027-01-01T23:59:10.905Z",
+      "count": 0,
+      "median": null,
+      "vintedCount": 0,
+      "vintedMedian": null,
       "frontierMaxId": "11389540383"
     }
   },
